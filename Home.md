@@ -10,27 +10,27 @@ A [BDD](http://dannorth.net/introducing-bdd/)/[TDD](https://en.wikipedia.org/wik
 How do I use it?
 ----------
 
-[Scenario]
-public void Push()
-{
-    var stack = default(Stack);
-    var element = default(int);
-
-    "Given an element"
-        .Given(() => element = 11);
-
-    "And a stack"
-        .And(() => stack = new Stack());
-
-    "When pushing the element onto the stack"
-        .When(() => stack.Push(element));
-
-    "Then the stack should not be empty"
-        .Then(() => stack.Should().NotBeEmpty());
-
-    "And the stack peek should be the element"
-        .And(() => stack.Peek().Should().Be(element));
-}
+	[Scenario]
+	public void Push()
+	{
+	    var stack = default(Stack);
+	    var element = default(int);
+	
+	    "Given an element"
+	        .Given(() => element = 11);
+	
+	    "And a stack"
+	        .And(() => stack = new Stack());
+	
+	    "When pushing the element onto the stack"
+	        .When(() => stack.Push(element));
+	
+	    "Then the stack should not be empty"
+	        .Then(() => stack.Should().NotBeEmpty());
+	
+	    "And the stack peek should be the element"
+	        .And(() => stack.Peek().Should().Be(element));
+	}
 
 The above example uses [FluentAssertions](http://fluentassertions.codeplex.com/) to ensure outcomes (see how the natural language of the Then and And phrases maps beautifully to the line of code below it).
 
