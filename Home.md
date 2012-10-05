@@ -104,7 +104,9 @@ Can I help to improve it and/or fix bugs?
 
 Absolutely! Please feel free to raise issues, fork the source code, send pull requests, etc.
 
-No pull request is too small. Even whitespace fixes are appreciated.
+No pull request is too small. Even whitespace fixes are appreciated. Before you contribute anything make sure you set autoclrf to true.
+
+    git config --local core.autocrlf true
 
 CI builds are hosted at [teamcity.codebetter.com](http://teamcity.codebetter.com/project.html?projectId=project204&tab=projectOverview) and are triggered after each commit to the default branch (including merging of pull requests).
 
