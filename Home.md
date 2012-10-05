@@ -1,7 +1,3 @@
-[NEW FEATURE in version 0.12.0](http://adamralph.blogspot.ch/2012/07/new-background-attribute-in-xbehavenet.html)
-
-[BREAKING CHANGES in version 0.11.0](http://adamralph.blogspot.ch/2012/07/breaking-changes-in-xbehavenet-0110.html)
-
 What is it?
 ----------
 
