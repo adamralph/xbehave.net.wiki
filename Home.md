@@ -5,7 +5,7 @@
 A [BDD](http://dannorth.net/introducing-bdd/)/[TDD](https://en.wikipedia.org/wiki/Test-driven_development) framework based on [xUnit.net](http://xunit.codeplex.com/) and inspired by [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin). Allows features and scenarios to be written directly in code rather than mapping to external feature files. Works seamlessly with xUnit.net tooling.
 
 ## How do I use it? ##
-
+[Continuous testing](Using xBehave.net with continuous test tools)
 	[Scenario]
 	public void Push()
 	{
