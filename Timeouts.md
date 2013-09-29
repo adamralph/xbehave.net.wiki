@@ -1,4 +1,4 @@
-xBehave.net provide the ability for specify a timeout for a given step.
+xBehave.net provides the ability to specify a timeout for a given step.
 
 If the step take longer than the specified timeout (in milliseconds) then the step fails.
 
