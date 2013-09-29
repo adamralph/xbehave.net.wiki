@@ -37,4 +37,4 @@ Also note that the example values are included in the test output, between the s
 
 This results in much cleaner output:
 
-[xbehave.xunit.console.html.examples.ommitted.png](http://xbehave.github.io/img/xbehave.xunit.console.html.examples.ommitted.png) 
+![xbehave.xunit.console.html.examples.ommitted.png](http://xbehave.github.io/img/xbehave.xunit.console.html.examples.ommitted.png)
