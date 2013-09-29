@@ -5,7 +5,7 @@ For example, the default syntax in xBehave.net is Given, When, Then but this is 
 E.g. adding xSpec style Establish, Because and It methods and Spec naming.
 
 ```csharp
-namespace XBehaveExample
+namespace Widget.Specs
 {
     using System;
     using FluentAssertions;
@@ -20,7 +20,7 @@ namespace XBehaveExample
         }
     }
 
-    public class CalculatorFeature
+    public class DescribeCalculator
     {
         [Spec]
         public void When1And2AreAdded(int x, int y, Calculator calculator, int answer)
