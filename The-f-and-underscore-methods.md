@@ -51,3 +51,5 @@ or xSpec style:
 "It should be a pass"
     ._(() => results.Should().ContainItemsAssignableTo<PassedResult>());
 ```
+
+You can also take this a step further and define your own syntax, see [[Extending xBehave.net]].
