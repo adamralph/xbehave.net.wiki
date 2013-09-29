@@ -1,4 +1,4 @@
-xBehave.net provides the ability for certain steps to be executed in isolation, so that any side effects which the produce do not affect any other steps.
+xBehave.net provides the ability for certain steps to be executed in isolation, so that any side effects which those steps produce do not affect any other steps.
 
 E.g.
 ```csharp
