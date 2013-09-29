@@ -11,3 +11,6 @@ xBehave.net is a an extension to [xUnit.net](http://xunit.net/) so you can use a
 xBehave.net is heavily inspired by [Cucumber](http://cukes.info/). If you are familiar with Cucumber then you will feel right at home with xBehave.net.
 
 If you've never used Cucumber before, don't worry. The syntax is easy to learn and you will be up and running in no time.
+
+* [[Documentation]]
+* [[FAQ]]
