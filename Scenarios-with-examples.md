@@ -30,5 +30,5 @@ results in this output:
 
 There are few things to note here:
 * Each parameter which does not have a corresponding example value (based purely on number of values/parameters) continues to have the default value passed for the parameter type (`null` for reference types and zero values for value types).
-* Each example effectively generates a completely separate scenario, each of which contains exactly the same steps.
+* Each `[Example]` effectively generates a completely separate scenario, each of which contains exactly the same steps.
 * The example values can be injected into the step descriptions using the format `{n}` where `n` is the ordinal number of the example value.
