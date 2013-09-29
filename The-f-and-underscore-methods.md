@@ -8,48 +8,57 @@ The `f` and `_` methods were added for two reasons:
 
 E.g. instead of typing out the Given, When, And, Then longhand, you can just write:
 ```csharp
-"Given a feature with a scenario with a single step which does not exceed it's timeout"
-    .f(() => feature = typeof(StepFastEnough));
+"Given the number 1"
+    .f(() => x = 1);
 
-"When the test runner runs the feature"
-    .f(() => results = TestRunner.Run(feature).ToArray());
+"And the number 2"
+    .f(() => y = 2);
 
-"Then there should be one result"
-    .f(() => results.Count().Should().Be(1));
+"And a calculator"
+    .f(() => calculator = new Calculator());
 
-"And the result should be a pass"
-    .f(() => results.Should().ContainItemsAssignableTo<PassedResult>());
+"When I add the numbers together"
+    .f(() => answer = calculator.Add(x, y));
+
+"Then the answer is 3"
+    .f(() => Assert.Equal(3, answer));
 ```
 
 or instead of using Given, When, Then, you may choose to use another vocabulary, such as Arrange, Act, Assert (3A's)
 
 ```csharp
-"Arrange"
-    .f(() => feature = typeof(StepFastEnough));
+"Arrange 1"
+    .f(() => x = 1);
+
+"Arrange 2"
+    .f(() => y = 2);
+
+"Arrange calculator"
+    .f(() => calculator = new Calculator());
 
 "Act"
-    .f(() => results = TestRunner.Run(feature).ToArray());
+    .f(() => answer = calculator.Add(x, y));
 
-"Assert there should be one result"
-    .f(() => results.Count().Should().Be(1));
-
-"Assert the result should be a pass"
-    .f(() => results.Should().ContainItemsAssignableTo<PassedResult>());
+"Assert"
+    .f(() => Assert.Equal(3, answer));
 ```
 
 or xSpec style:
 ```csharp
-"Establish a feature with a scenario with a single step which does not exceed it's timeout"
-    ._(() => feature = typeof(StepFastEnough));
+"Establish 1"
+    .f(() => x = 1);
 
-"Because the test runner runs the feature"
-    ._(() => results = TestRunner.Run(feature).ToArray());
+"Establish 2"
+    .f(() => y = 2);
 
-"It should have one result"
-    ._(() => results.Count().Should().Be(1));
+"Establish calculator"
+    .f(() => calculator = new Calculator());
 
-"It should be a pass"
-    ._(() => results.Should().ContainItemsAssignableTo<PassedResult>());
+"Because I add the numbers together"
+    .f(() => answer = calculator.Add(x, y));
+
+"It answers 3"
+    .f(() => Assert.Equal(3, answer));
 ```
 
 You can also take this a step further and define your own syntax, see [[Extending xBehave.net]].
