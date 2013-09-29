@@ -4,6 +4,8 @@ You can use any isolation library you like with xBehave.net. Our recommendation 
 
 E.g.
 ```csharp
+    using FakeItEasy;
+
     public class CandyShopFeature
     {
         [Scenario]
