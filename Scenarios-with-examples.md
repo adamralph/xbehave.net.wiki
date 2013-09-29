@@ -29,6 +29,6 @@ results in this output:
 ![xbehave.xunit.console.html.examples.png](http://xbehave.github.io/img/xbehave.xunit.console.html.examples.png)
 
 There are few things to note here:
-* Each parameter which does not have a corresponding example value (based purely on number of values/parameters) continues to have the default value passed for the parameter type (`null` for reference types and zero values for value types).
+* Each parameter which does not have a corresponding example value (based purely on number of values/parameters) continues to have its default value passed (`null` for reference types and zero values for value types).
 * Each `[Example]` effectively generates a new scenario, and the first number in the three part numeric shows the ordinal number of each scenario
 * The example values can be injected into the step descriptions using the format `{n}` where `n` is the ordinal number of the example value.
