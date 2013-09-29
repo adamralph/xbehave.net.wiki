@@ -1,0 +1,50 @@
+xBehave.net allows the addition of background steps, equivalent to Cucumber [Background](https://github.com/cucumber/cucumber/wiki/Background).
+
+E.g.
+```csharp
+public class CalculatorFeature
+{
+    private Calculator calculator;
+
+    [Background]
+    public void Background()
+    {
+        "Given a calculator"
+            .Given(() => this.calculator = new Calculator());
+    }
+
+    [Scenario]
+    public void Addition(int x, int y, int answer)
+    {
+        "Given the number 1"
+            .Given(() => x = 1);
+
+        "And the number 2"
+            .And(() => y = 2);
+
+        "When I add the numbers together"
+            .When(() => answer = calculator.Add(x, y));
+
+        "Then the answer is 3"
+            .Then(() => Assert.Equal(3, answer));
+    }
+
+    [Scenario]
+    public void Multiplication(int x, int y, int answer)
+    {
+        "Given the number 2"
+            .Given(() => x = 2);
+
+        "And the number 3"
+            .And(() => y = 3);
+
+        "When I multiply the numbers together"
+            .When(() => answer = calculator.Multiply(x, y));
+
+        "Then the answer is 6"
+            .Then(() => Assert.Equal(6, answer));
+    }
+}
+```
+
+The background method is executed exactly once before *each* scenario.
