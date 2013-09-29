@@ -35,6 +35,9 @@ namespace Widgets.Features
     using FluentAssertions;
     using Xbehave;
 
+    // In order to build complicated widgets
+    // As a widget builder
+    // I want a calculator for performing basic arithmetic
     public class CalculatorFeature
     {
         [Scenario]
