@@ -7,9 +7,9 @@ The basic anatomy of a scenario is:
 * A scenario (e.g. C# method)
 * Some steps (e.g. delegates defined inside a C# method)
 
-A containing assembly contains the tests for the features or specs of your system under test.  E.g. if the library you want to test is named `Widgets`, you might create a library named `Widgets.Features` or `Widget.Specs` (see [[What kind of tests can I write using xBehave.net?]]). This is the equivalent of creating a test library using xUnit.net or NUnit. 
+A containing assembly contains the tests for the features or specs of your system under test (SUT).  E.g. if the library you want to test is named `Widgets`, you might create a library named `Widgets.Features` or `Widget.Specs` (see [[What kind of tests can I write using xBehave.net?]]). This is the equivalent of creating a test library using xUnit.net or NUnit. 
 
-A containing type groups your scenarios together. E.g. if one of your features is a calculator, you might create a class named `CalculatorFeature`. This is the equivalent of creating a test class to contain a set of xUnit.net facts or NUnit test methods.
+A containing type groups your scenarios together. E.g. if one of your features is a calculator, you might create a class named `CalculatorFeature`. This is the equivalent of creating a test class to contain a set of xUnit.net facts or NUnit tests.
 
 The name of your scenario should describe it adequately. E.g. if you want to cover the scenario of adding numbers together with your calculator then you might name the scenario `Addition`.
 
@@ -61,3 +61,20 @@ namespace Widgets.Features
     }
 }
 ```
+Let's examine this scenario bit by bit.
+
+First of all we have our feature introduction:
+```csharp
+    // In order to build complicated widgets
+    // As a widget builder
+    // I want a calculator for performing basic arithmetic
+    public class CalculatorFeature
+```
+As in [Cucumber](https://github.com/cucumber/cucumber/wiki/Feature-Introduction), this is free text which is not parsed. Its purpose is to describe the feature to the reader. The name of the feature is the class name, which is the equivalent of the first line of a Cucumber feature introduction.
+
+Next we have the scenario name:
+```csharp
+        [Scenario]
+        public void Addition(int x, int y, Calculator calculator, int answer)
+```
+The `[Scenario]` attribute marks the method as a scenario and is the equivalent of the xUnit.net `[Fact]` and NUNit `[Test]` attributes.
