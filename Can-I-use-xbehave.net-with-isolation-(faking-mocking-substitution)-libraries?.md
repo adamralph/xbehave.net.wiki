@@ -1,6 +1,8 @@
 Of course!
 
-You can use any isolation library you like with xBehave.net. Our recommendation is [FakeItEasy](http://fakeiteasy.github.io/).
+You can use any isolation library you like with xBehave.net.
+
+Our recommendation is [FakeItEasy](http://fakeiteasy.github.io/).
 
 E.g.
 ```csharp
