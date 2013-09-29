@@ -1,6 +1,7 @@
 * Ensure you are able to execute xUnit.net tests in Visual Studio (see [xUnit.net](https://xunit.codeplex.com/))
 * Create a new Class Library project in Visual Studio
-* Open the package manager console: Tools -> Library Package Manager -> Package Manager Console
+* Open the package manager console
+  - Tools -> Library Package Manager -> Package Manager Console
 * Execute `Install-Package Xbehave`
 * Add the following code to a class file in your project:
 ```csharp
