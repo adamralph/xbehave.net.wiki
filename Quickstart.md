@@ -41,7 +41,7 @@ namespace XBehaveQuickStart
     }
 }
 ```
-* Execute the scenario in exactly the same way you would normally execute an xUnit.net `Fact` or `Theory`
+* Execute the scenario in exactly the same way you would normally execute an xUnit.net `Fact` or `Theory` -observe that there a 5 successful tests, one for each step in the scenario
 * Voilà - you've just written and successfully executed your first xBehave.net scenario
 
 For more information, see [[Writing scenarios]]
