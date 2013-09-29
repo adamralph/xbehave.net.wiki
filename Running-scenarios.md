@@ -19,7 +19,13 @@ Depending on how your test runner works, you may have an equivalent output in a 
 
 As you can see, the name of each test command consists of the containing type name, the scenario name, a three part numeric and the step description.
 
-The three part numeric is in the form `{method call #}.{isolated step #}.{step #}`. The first number, (method call #) is incremented for each set of example values passed to the scenario method (see [[Scenarios with examples]]). If there are are no example values then this is always `01`. The second number (isolated step #) is incremented each time an isolated step is encountered and executed (see [[Isolated steps]]). If there are no isolated steps then this is always `01`. The third number (step #) is incremented for each step.
+The three part numeric is in the form `{method call #}.{isolated step #}.{step #}`.
+
+The first number, (method call #) is incremented for each set of example values passed to the scenario method (see [[Scenarios with examples]]). If there are are no example values then this is always `01`.
+
+The second number (isolated step #) is incremented each time an isolated step is encountered and executed (see [[Isolated steps]]). If there are no isolated steps then this is always `01`.
+
+The third number (step #) is incremented for each step.
 
 If a step fails, you will see a message identifying that step and all subsequent steps which were also marked as failures. E.g.
 
