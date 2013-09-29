@@ -49,4 +49,4 @@ public class CalculatorFeature
 
 The background method is executed exactly once before *each* scenario.
 
-See also [New Background Attribute in xBehave.net 0.12.0](http://adamralph.com/2012/07/28/new-background-attribute-in-xbehave-net-0-12-0/).
+For another example see the blog post ["New Background Attribute in xBehave.net 0.12.0"](http://adamralph.com/2012/07/28/new-background-attribute-in-xbehave-net-0-12-0/).
