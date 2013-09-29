@@ -45,4 +45,4 @@ namespace XBehaveQuickStart
 * Observe the execution of 5 successful tests, one for each step in the scenario
 * Voilà - you've just written and successfully executed your first xBehave.net scenario
 
-For more information, see [[Writing scenarios]]
+For more information, see [[Writing scenarios]] and [[Running scenarios]].
