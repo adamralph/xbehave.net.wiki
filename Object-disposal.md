@@ -1,0 +1,25 @@
+xBehave.net provides an easy way to ensure an object implementing `IDisposable` is disposed after execution of a scenario.
+
+This is done by simply calling the `Using()` extension method immediately after creation of the `IDisposable` object. The object is then registered by xBehave.net for disposal immediately after all the steps in the scenario have been executed. xBehave.net also guarantees disposal in the event of unhandled exceptions, rather like a C# `using { }` block.
+
+E.g. let us imagine the our `Calculator` is some valve driven museum piece which needs careful winding down after usage.
+```csharp
+[Scenario]
+public void Addition(int x, int y, Calculator calculator, int answer)
+{
+    "Given the number 1"
+        .Given(() => x = 1);
+
+    "And the number 2"
+        .And(() => y = 2);
+
+    "And a calculator"
+        .And(() => calculator = new Calculator().Using());
+
+    "When I add the numbers together"
+        .When(() => answer = calculator.Add(x, y));
+
+    "Then the answer is 3"
+        .Then(() => Assert.Equal(3, answer));
+}
+```
