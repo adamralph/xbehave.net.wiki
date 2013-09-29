@@ -1,4 +1,5 @@
 * [[Writing scenarios]]
+* [[The f and underscore methods]]
 * [[Scenarios with examples]]
 * [[Backgrounds]]
 * [[Isolated steps]]
@@ -6,3 +7,4 @@
 * [[Teardown]]
 * [[Skipping scenarios/steps]]
 * [[Timeouts]]
+* [[Extending xBehave.net]]
