@@ -92,4 +92,6 @@ public void Addition()
     ...
 ```
 
-Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, xBehave.net does not distinguish between each type of step. It is up to you to organise them as you see fit. All the Gherkin step types, (Given, When, Then, And, But) are built in, but you don't have to use these if you don't want to. You can use the more general [[f or _|The f and underscore methods]] methods or you can even extend xBehave.net with your own vocabulary (see [[Extending xBehave.net]].
+Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, xBehave.net does not distinguish between each type of step. It is up to you to organise them as you see fit. All the Gherkin step types, (Given, When, Then, And, But) are built in, but you don't have to use these if you don't want to. You can use the more general [[f or _|The f and underscore methods]] methods or you can even extend xBehave.net with your own vocabulary (see [[Extending xBehave.net]]).
+
+For an explanation of what happens when you run a scenario, see [[Running scenarios]].
