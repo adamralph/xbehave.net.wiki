@@ -21,15 +21,7 @@ As you can see, the name of each test command consists of the containing type na
 
 If a step fails, you will see a message identifying that step and all subsequent steps which were also marked as failures. E.g.
 
-> ------ Test started: Assembly: ClassLibrary1.dll ------
-> 
-> Test 'XBehaveQuickStart.CalculatorFeature.Addition() [01.01.05] Then the answer is 4' failed: Assert.Equal() Failure
-> Expected: 4
-> Actual:   3
->
-> Test 'XBehaveQuickStart.CalculatorFeature.Addition() [01.01.06] And the answer is less than 5' failed: System.InvalidOperationException : Failed to execute preceding step "[01.01.05] Then the answer is 4".
-
-(stack traces redacted)
+![xbehave.xunit.console.html.fail.png](http://xbehave.github.io/img/xbehave.xunit.console.html.fail.png)
 
 ### Three part numeric
 
