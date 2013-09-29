@@ -6,6 +6,6 @@
 * [[Isolated steps]]
 * [[Object disposal]]
 * [[Teardown]]
-* [[Skipping scenarios/steps]]
+* [[Skipping steps and scenarios]]
 * [[Timeouts]]
 * [[Extending xBehave.net]]
