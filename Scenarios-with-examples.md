@@ -35,7 +35,7 @@ There are few things to note here:
 
 Also note that the example values are included in the test output, between the scenario name and the three part numeric. If you are taking advantage of the ability to inject the example values into the step descriptions as in the above example, the extra rendering of the example values is redundant and can be omitted.
 
-This is done by applying the attribute `[OmitArgumentsFromScenarioNames(true)]`. This attribute can be applied at the assembly, type or method level.
+This is done by applying the attribute `[OmitArgumentsFromScenarioNames(true)]` to your scenario. Note that this attribute can be applied at the assembly, type or method level.
 
 This results in much cleaner output:
 
