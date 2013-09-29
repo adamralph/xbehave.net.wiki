@@ -23,7 +23,7 @@ namespace Widget.Specs
     public class DescribeCalculator
     {
         [Spec]
-        public void When1And2AreAdded(int x, int y, Calculator calculator, int answer)
+        public void When1And2AreAdded(Calculator calculator, int answer)
         {
             "Establish a calculator"
                 .Establish(() => calculator = new Calculator());
