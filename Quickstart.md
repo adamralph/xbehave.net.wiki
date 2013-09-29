@@ -3,7 +3,7 @@
 * Open the package manager console: Tools -> Library Package Manager -> Package Manager Console
 * Execute `Install-Package Xbehave`
 * Add the following code to a class file in your project:
-```C#
+```csharp
 namespace XBehaveQuickStart
 {
     using Xbehave;
