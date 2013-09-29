@@ -6,5 +6,3 @@
 * [[Teardown]]
 * [[Skipping scenarios/steps]]
 * [[Timeouts]]
-* Misc
-  - [[Using xBehave.net with continuous test tools]]
