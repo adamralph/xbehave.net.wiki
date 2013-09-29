@@ -27,8 +27,8 @@ If a step fails, you will see a message identifying that step and all subsequent
 
 The three part numeric is used to order the test output and is in the form `{method call #}.{isolated step #}.{step #}`.
 
-The first number, (method call #) is incremented for each set of example values passed to the scenario method (see [[Scenarios with examples]]). If there are are no example values then this is always `01`.
+The first number is incremented for each set of example values passed to the scenario method (see [[Scenarios with examples]]). If there are are no example values then this is always `01`.
 
-The second number (isolated step #) is incremented each time an isolated step is encountered and executed (see [[Isolated steps]]). If there are no isolated steps then this is always `01`.
+The second number is incremented each time an isolated step is encountered and executed (see [[Isolated steps]]). If there are no isolated steps then this is always `01`.
 
-The third number (step #) is incremented for each step.
+The third number is incremented for each step.
