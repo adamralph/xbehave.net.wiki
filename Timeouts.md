@@ -1,6 +1,6 @@
 xBehave.net provides the ability to specify a timeout for a given step.
 
-If the step take longer than the specified timeout (in milliseconds) then the step fails.
+If execution of the step takes longer than the specified timeout (in milliseconds) then the step fails.
 
 E.g. let us imagine our `Calculator` is some steampunk museum piece and part of the upkeep is making sure it doesn't get too slow
 ```csharp
