@@ -30,6 +30,7 @@ results in this output:
 
 There are few things to note here:
 * Each parameter which does not have a corresponding example value (based purely on number of values/parameters) continues to have its default value passed (`null` for reference types and zero values for value types).
+* You are not limited to using only the `[Example]` attribute for providing values. Any attribute which inherits from the xUnit.net `[InlineData]` attribute will also work, including xUnit.net's own `[ClassData]`, `[OleDbData]`, `[SqlServerData]`, `[ExcelData]` and `[PropertyData]`.
 * Each `[Example]` effectively generates a new scenario, and the first number in the three part numeric shows the ordinal number of each scenario
 * The example values can be injected into the step descriptions using the format `{n}` where `n` is the ordinal number of the example value.
 
