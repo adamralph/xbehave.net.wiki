@@ -1,1 +1,3 @@
-[[Using xBehave.net with continuous test tools]]
+* [[Quickstart]]
+* [[Documentation]]
+* [[FAQ]]
