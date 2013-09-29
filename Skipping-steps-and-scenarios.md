@@ -10,8 +10,7 @@ public void Addition(int x, int y, Calculator calculator, int answer)
         .And(() => y = 2);
 
     "And a calculator"
-        .And(() => calculator = new Calculator())
-        .Teardown(() => calculator.CoolDown());
+        .And(() => calculator = new Calculator());
 
     "When I add the numbers together"
         .When(() => answer = calculator.Add(x, y));
@@ -33,8 +32,7 @@ public void Addition(int x, int y, Calculator calculator, int answer)
         .And(() => y = 2);
 
     "And a calculator"
-        .And(() => calculator = new Calculator())
-        .Teardown(() => calculator.CoolDown());
+        .And(() => calculator = new Calculator());
 
     "When I add the numbers together"
         .When(() => answer = calculator.Add(x, y));
