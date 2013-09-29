@@ -1,6 +1,6 @@
 xBehave.net allows the passing of example values for the parameters in a scenario method.
 
-This is equivalent to Cucumber's [Scenario Outlines feature](https://github.com/cucumber/cucumber/wiki/Scenario-Outlines) and is very similar to xUnit.net's `[Theory]` attribute for data driven testing.
+This is equivalent to Cucumber's [Scenario Outlines](https://github.com/cucumber/cucumber/wiki/Scenario-Outlines) and works in a similar manner to xUnit.net's `[Theory]` attribute for data driven testing.
 
 E.g.
 ```csharp
