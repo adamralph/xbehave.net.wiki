@@ -26,7 +26,7 @@ public void Addition(int x, int y, Calculator calculator, int answer)
 }
 ```
 
-In this (somewhat contrived) example the "Then the answer is one less than 4" mutates the `answer` variable by incrementing it, but since the step is executed in isolation, the side effect is not seen by the "And the answer is 3" step.
+In this (somewhat contrived) example the "Then the answer is one less than 4" step mutates the `answer` variable by incrementing it, but since the step is executed in isolation, the side effect is not seen by the "And the answer is 3" step.
 
 What is this sorcery? It's actually a rather brute force method. When xBehave.net sees an isolated steo, it creates an isolated context containing a copy of all preceding steps plus the defined step, executes this context, and then continues executing the original context with the isolated step ommitted. I.e. an extra scenario is generated just for the isolated step, containing all steps up to and including the isolated step.
 
@@ -34,4 +34,4 @@ The test output looks like this:
 
 ![xbehave.xunit.console.html.isolated.step.png](http://xbehave.github.io/img/xbehave.xunit.console.html.isolated.step.png)
 
-As you can see, the first context contains all steps up to and including the isolated step. The second context contains all the steps except the isolated step. The context number is indicated by the second number in the three part numeric.
+The first context contains all steps up to and including the isolated step. The second context contains all the steps except the isolated step. The context number is indicated by the second number in the three part numeric.
