@@ -1,3 +1,5 @@
+Like [Cucumber](https://github.com/cucumber/cucumber/wiki/Given-When-Then), xBehave.net does not make any distinction between Given, When, Then, And and But steps. It also makes no distinction between these and two other methods, `f` and `_`.
+
 The `f` and `_` methods were added for two reasons:
 * Less typing
 * Custom vocabulary
