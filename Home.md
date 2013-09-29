@@ -8,9 +8,9 @@
 
 xBehave.net is a an extension to [xUnit.net](http://xunit.net/) so you can use all existing xUnit.net tooling to execute scenarios written using xBehave.net and you can mix and match xBehave.net scenarios and xUnit.net tests in the same project or even in the same class.
 
-xBehave.net is heavily inspired by [Cucumber](http://cukes.info/). If you are familiar with Cucumber then you will feel right at home with xBehave.net.
+xBehave.net is heavily inspired by [Cucumber](http://cukes.info/). If you are familiar with Cucumber then you will feel right at home with xBehave.net. If you've never used Cucumber before, don't worry. The syntax is easy to learn and you will be up and running in no time.
 
-If you've never used Cucumber before, don't worry. The syntax is easy to learn and you will be up and running in no time.
+xBehave.net is not restricted to Cucumber's "Given When Then Gherkin" language. You can use the more [[general methods|The f and underscore methods]] if you want freedom with your vocabulary or even extend xBehave.net by [[adding your own specific vocabulary|Extending xBehave.net]].
 
 * [[Quickstart]]
 * [[Documentation]]
