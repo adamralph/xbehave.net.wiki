@@ -23,7 +23,7 @@ public void Addition(int x, int y, Calculator calculator, int answer)
 ```
 or perhaps things are so bad right now you need to temporarily skip an entire scenario:
 ```csharp
-[Scenario(Skip = "I just can't work out this addition business yet, I'm getting exception thrown everywhere.")]
+[Scenario(Skip = "I just can't work out this addition business yet, I'm getting exceptions thrown everywhere.")]
 public void Addition(int x, int y, Calculator calculator, int answer)
 {
     "Given the number 1"
