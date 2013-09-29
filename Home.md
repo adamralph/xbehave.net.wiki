@@ -12,5 +12,6 @@ xBehave.net is heavily inspired by [Cucumber](http://cukes.info/). If you are fa
 
 If you've never used Cucumber before, don't worry. The syntax is easy to learn and you will be up and running in no time.
 
+* [[Quickstart]]
 * [[Documentation]]
 * [[FAQ]]
