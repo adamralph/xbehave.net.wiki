@@ -43,3 +43,5 @@ namespace XBehaveQuickStart
 ```
 * Execute the scenario in exactly the same way you would normally execute an xUnit.net `Fact` or `Theory`
 * Voilà - you've just written and successfully executed your first xBehave.net scenario
+
+For information, see [[Writing scenarios]]
