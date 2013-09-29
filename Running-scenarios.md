@@ -1,4 +1,6 @@
-xBehave.net scenarios can be run using any tooling which is capable of running xUnit.net tests. This includes, but is not restricted to:
+xBehave.net scenarios can be run using any tooling which is capable of running xUnit.net tests.
+
+This includes, but is not restricted to:
 
 * xunit.console.exe/xunit.console.clr4.exe
 * TestDriven.Net
@@ -9,16 +11,24 @@ When an xBehave.net scenario is executed, am xUnit.net test command is generated
 
 As soon as a step in a scenario fails, all remaining steps in the scenario are not executed and are marked as failures. This behaviour can be overridden, see [[Continuing step execution after failure]].
 
-If the example shown in [[Quickstart]] is executed using xunit.console.clr4.exe, the output is as follows:-
+If the example shown in [[Quickstart]] is executed using xunit.console.clr4.exe, the html output is as follows:-
 
-```xml
-<assembly name="C:\Users\JohnDoe\Documents\Visual Studio 2012\Projects\ClassLibrary1\ClassLibrary1\bin\Debug\ClassLibrary1.dll" run-date="2013-09-29" run-time="15:31:55" configFile="C:\Users\JohnDoe\Documents\Visual Studio 2012\Projects\ClassLibrary1\packages\xunit.runners.1.9.2\tools\xunit.console.clr4.exe.Config" time="0.357" total="5" passed="5" failed="0" skipped="0" environment="64-bit .NET 4.0.30319.33440" test-framework="xUnit.net 1.9.2.1705">
-    <class time="0.357" name="XBehaveQuickStart.CalculatorFeature" total="5" passed="5" failed="0" skipped="0">
-        <test name="XBehaveQuickStart.CalculatorFeature.Addition() [01.01.01] Given the number 1" type="XBehaveQuickStart.CalculatorFeature" method="Addition" result="Pass" time="0.353" />
-        <test name="XBehaveQuickStart.CalculatorFeature.Addition() [01.01.02] And the number 2" type="XBehaveQuickStart.CalculatorFeature" method="Addition" result="Pass" time="0.000" />
-        <test name="XBehaveQuickStart.CalculatorFeature.Addition() [01.01.03] And a calculator" type="XBehaveQuickStart.CalculatorFeature" method="Addition" result="Pass" time="0.000" />
-        <test name="XBehaveQuickStart.CalculatorFeature.Addition() [01.01.04] When I add the numbers together" type="XBehaveQuickStart.CalculatorFeature" method="Addition" result="Pass" time="0.000" />
-        <test name="XBehaveQuickStart.CalculatorFeature.Addition() [01.01.05] Then the answer is 3" type="XBehaveQuickStart.CalculatorFeature" method="Addition" result="Pass" time="0.004" />
-    </class>
-</assembly>
-```
+![xbehave.xunit.console.html.png](http://xbehave.github.io/img/xbehave.xunit.console.html.png)
+
+Depending on how your test runner works, you may have an equivalent output in a GUI or in the VS console.
+
+As you can see, the name of each test command consists of the containing type name, the scenario name, a three part numeric and the step description.
+
+The three part numeric is in the form `{method call #}.{isolated step #}.{step #}`. The first number, (method call #) is incremented for each set of example values passed to the scenario method (see [[Scenarios with examples]]). If there are are no example values then this is always `01`. The second number (isolated step #) is incremented each time an isolated step is encountered and executed (see [[Isolated steps]]). If there are no isolated steps then this is always `01`. The third number (step #) is incremented for each step.
+
+If a step fails, you will see a message identifying that step and all subsequent steps which were also marked as failures. E.g.
+
+> ------ Test started: Assembly: ClassLibrary1.dll ------
+> 
+> Test 'XBehaveQuickStart.CalculatorFeature.Addition() [01.01.05] Then the answer is 4' failed: Assert.Equal() Failure
+> Expected: 4
+> Actual:   3
+>
+> Test 'XBehaveQuickStart.CalculatorFeature.Addition() [01.01.06] And the answer is less than 5' failed: System.InvalidOperationException : Failed to execute preceding step "[01.01.05] Then the answer is 4".
+
+(stack traces redacted)
