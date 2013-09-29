@@ -7,7 +7,7 @@ This includes, but is not restricted to:
 * [ReSharper](http://www.jetbrains.com/resharper/)
 * [Unit Test Explorer in Visual Studio 2012 or later](http://visualstudiogallery.msdn.microsoft.com/463c5987-f82b-46c8-a97e-b1cde42b9099)
 
-When an xBehave.net scenario is executed, am xUnit.net test command is generated for each step in the scenario. In order for the scenario to succeed, every step in the scenario must succeed.
+When an xBehave.net scenario is executed, an xUnit.net test command is generated for each step in the scenario. In order for the scenario to succeed, every step in the scenario must succeed.
 
 As soon as a step in a scenario fails, all remaining steps in the scenario are not executed and are marked as failures. This behaviour can be overridden, see [[Continuing step execution after failure]].
 
