@@ -1,4 +1,3 @@
-* [[TL;DR Quickstart]]
 * [[Writing scenarios]]
 * [[Scenarios with examples]]
 * [[Backgrounds]]
