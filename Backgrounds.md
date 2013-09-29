@@ -49,4 +49,6 @@ public class CalculatorFeature
 
 The background method is executed exactly once before *each* scenario.
 
+Any [[disposable objects|Object disposal]] or [[teardown|Teardown]] delegates registered in a background method are executed after the execution of *each* scenario.
+
 For another example see the blog post ["New Background Attribute in xBehave.net 0.12.0"](http://adamralph.com/2012/07/28/new-background-attribute-in-xbehave-net-0-12-0/).
