@@ -1,3 +1,5 @@
+![xBehave.net logo](https://raw.github.com/xbehave/xbehave.net/master/assets/xbehave_128x128.png)
+
 ### TL;DR
 [[Quickstart]]
 
