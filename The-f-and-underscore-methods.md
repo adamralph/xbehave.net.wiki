@@ -4,6 +4,8 @@ The `f` and `_` methods were added for two reasons:
 * Less typing
 * Custom vocabulary
 
+(`f` and `_` are interchangeable according to taste).
+
 E.g. instead of typing out the Given, When, And, Then longhand, you can just write:
 ```csharp
 "Given a feature with a scenario with a single step which does not exceed it's timeout"
@@ -18,4 +20,34 @@ E.g. instead of typing out the Given, When, And, Then longhand, you can just wri
 "And the result should be a pass"
     .f(() => results.Should().ContainItemsAssignableTo<PassedResult>());
 ```
-(`f` and `_` are interchangeable according to taste).
+
+E.g. instead of using Given, When, Then, you may choose to use another vocabulary, such as Arrange, Act, Assert (3A's)
+
+```csharp
+"Arrange"
+    .f(() => feature = typeof(StepFastEnough));
+
+"Act"
+    .f(() => results = TestRunner.Run(feature).ToArray());
+
+"Assert there should be one result"
+    .f(() => results.Count().Should().Be(1));
+
+"Assert the result should be a pass"
+    .f(() => results.Should().ContainItemsAssignableTo<PassedResult>());
+```
+
+or xSpec style:
+```csharp
+"Establish a feature with a scenario with a single step which does not exceed it's timeout"
+    ._(() => feature = typeof(StepFastEnough));
+
+"Because the test runner runs the feature"
+    ._(() => results = TestRunner.Run(feature).ToArray());
+
+"It should have one result"
+    ._(() => results.Count().Should().Be(1));
+
+"It should be a pass"
+    ._(() => results.Should().ContainItemsAssignableTo<PassedResult>());
+```
