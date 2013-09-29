@@ -79,6 +79,17 @@ Next we have the scenario name:
 ```
 The `[Scenario]` attribute marks the method as a scenario and is the equivalent of the xUnit.net `[Fact]` and NUnit `[Test]` attributes. The name of the scenario is the method name.
 
-The parameters of the method are simply a shorthand way of declaring the variables which will be used within the scenario steps. The method will be invoked with default values passed for each parameter, i.e. `null` for reference types and zero values for value types. You can also supply example values for these parameters for executing scenarios in a data-driven/spec by example manner (see [[Scenarios with examples]]).
+The parameters of the method are simply a convenient way of declaring the variables which will be used within the scenario steps. The method will be invoked with default values passed for each parameter, i.e. `null` for reference types and zero values for value types. You can also supply example values for these parameters for executing scenarios in a data-driven/spec by example manner (see [[Scenarios with examples]]). If you don't want to declare your variable as parameters in this way, you can declare them within the scenario body instead. E.g.
+
+```csharp
+[Scenario]
+public void Addition()
+{
+    var x = 0;
+    var y = 0;
+    var calculator = null;
+    var answer = 0;
+    ...
+```
 
 Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, xBehave.net does not distinguish between each type of step. It is up to you to organise them as you see fit. All the Gherkin step types, (Given, When, Then, And, But) are built in, but you don't have to use these if you don't want to. You can use the more general [[f or _|The f and underscore methods]] methods or you can even extend xBehave.net with your own vocabulary (see [[Extending xBehave.net]].
