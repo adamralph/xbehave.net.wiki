@@ -1,4 +1,4 @@
-xBehave.net scenarios can be run using any tooling which is capable of running xUnit.net tests.
+xBehave.net scenarios can be run using any tooling which is capable of running [xUnit.net](http://xunit.net) tests.
 
 This includes, but is not restricted to:
 
