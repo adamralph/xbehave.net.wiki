@@ -1,6 +1,6 @@
-xBehave.net scenarios are very similar to [Cucumber](http://cukes.info/) scenarios.
+The vocabulary of an xBehave.net scenario is very similar to a [Cucumber](http://cukes.info/) scenario. Their anatomy, however, is rather different. An xBehave.net scenario is contained completely in code.
 
-The basic anatomy of a scenario is:
+The basic anatomy of an xBehave.net scenario is:
 
 * A containing assembly
 * A containing type (e.g. C# class)
