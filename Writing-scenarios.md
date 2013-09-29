@@ -13,7 +13,7 @@ A containing type groups your scenarios together. E.g. if one of your features i
 
 The name of your scenario should describe it adequately. E.g. if you want to cover the scenario of adding numbers together with your calculator then you might name the scenario `Addition`.
 
-The steps within a scenario contain the code which is executed during the scenario and typically defined using the vocabulary of [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin).
+The steps within a scenario contain the code which is executed during the scenario and are typically defined using the vocabulary of [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin).
 
 Let's take a look at an example.
 ```csharp
