@@ -17,15 +17,7 @@ If the example shown in [[Quickstart]] is executed using xunit.console.clr4.exe,
 
 Depending on how your test runner works, you may have an equivalent output in a GUI or in the VS console.
 
-As you can see, the name of each test command consists of the containing type name, the scenario name, a three part numeric and the step description.
-
-The three part numeric is in the form `{method call #}.{isolated step #}.{step #}`.
-
-The first number, (method call #) is incremented for each set of example values passed to the scenario method (see [[Scenarios with examples]]). If there are are no example values then this is always `01`.
-
-The second number (isolated step #) is incremented each time an isolated step is encountered and executed (see [[Isolated steps]]). If there are no isolated steps then this is always `01`.
-
-The third number (step #) is incremented for each step.
+As you can see, the name of each test command consists of the containing type name, the scenario name, a three part numeric used for ordering the output (see below) and the step description.
 
 If a step fails, you will see a message identifying that step and all subsequent steps which were also marked as failures. E.g.
 
@@ -38,3 +30,13 @@ If a step fails, you will see a message identifying that step and all subsequent
 > Test 'XBehaveQuickStart.CalculatorFeature.Addition() [01.01.06] And the answer is less than 5' failed: System.InvalidOperationException : Failed to execute preceding step "[01.01.05] Then the answer is 4".
 
 (stack traces redacted)
+
+### Three part numeric
+
+The three part numeric is used to order the test output and is in the form `{method call #}.{isolated step #}.{step #}`.
+
+The first number, (method call #) is incremented for each set of example values passed to the scenario method (see [[Scenarios with examples]]). If there are are no example values then this is always `01`.
+
+The second number (isolated step #) is incremented each time an isolated step is encountered and executed (see [[Isolated steps]]). If there are no isolated steps then this is always `01`.
+
+The third number (step #) is incremented for each step.
