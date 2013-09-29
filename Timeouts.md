@@ -1,0 +1,26 @@
+xBehave.net provide the ability for specify a timeout for a given step.
+
+If the step take longer than the specified timeout (in milliseconds) then the step fails.
+
+E.g. let us imagine our `Calculator` is some steampunk museum piece and part of the upkeep is making sure it doesn't get too slow
+```csharp
+[Scenario]
+public void Addition(int x, int y, Calculator calculator, int answer)
+{
+    "Given the number 1"
+        .Given(() => x = 1);
+
+    "And the number 2"
+        .And(() => y = 2);
+
+    "And a calculator"
+        .And(() => calculator = new Calculator());
+
+    "When I add the numbers together"
+        .When(() => answer = calculator.Add(x, y))
+        .WithTimeout(1000);
+
+    "Then the answer is 3"
+        .Then(() => Assert.Equal(3, answer));
+}
+```
