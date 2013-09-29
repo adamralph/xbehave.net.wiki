@@ -26,7 +26,7 @@ public void Addition(int x, int y, Calculator calculator, int answer)
 }
 ```
 
-In this (somewhat contrived) example the "Then the answer is one less than 4" step mutates the `answer` variable by incrementing it, but since the step is executed in isolation, the side effect is not seen by the "And the answer is 3" step.
+In this (somewhat contrived) example the "Then the answer is one less than 4" step mutates the `answer` variable by incrementing it, but because the step is executed in isolation, the side effect is not seen by the "And the answer is 3" step.
 
 What is this sorcery? It's actually a rather brute force method. When xBehave.net sees an isolated step, it creates a separate execution context containing a copy of all preceding steps plus the isolated step, executes this context, and then continues executing the original context with the isolated step omitted.
 
