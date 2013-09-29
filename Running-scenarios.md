@@ -2,7 +2,7 @@ xBehave.net scenarios can be run using any tooling which is capable of running [
 
 This includes, but is not restricted to:
 
-* xUnit.net console or GUI (available for [download](https://xunit.codeplex.com/)or installation via [NuGet](https://www.nuget.org/packages/xunit.runners))
+* xUnit.net console or GUI ([download](https://xunit.codeplex.com/) or install via [NuGet](https://www.nuget.org/packages/xunit.runners))
 * [TestDriven.Net](http://testdriven.net/)
 * [ReSharper](http://www.jetbrains.com/resharper/)
 * [Unit Test Explorer in Visual Studio 2012 or later](http://visualstudiogallery.msdn.microsoft.com/463c5987-f82b-46c8-a97e-b1cde42b9099)
