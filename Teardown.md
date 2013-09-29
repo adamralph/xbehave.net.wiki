@@ -20,10 +20,6 @@ public void Addition(int x, int y, Calculator calculator, int answer)
     "When I add the numbers together"
         .When(() => answer = calculator.Add(x, y));
 
-    "Then the answer is one less than 4"
-        .Then(() => Assert.Equal(4, ++answer))
-        .InIsolation();
-
     "Then the answer is 3"
         .Then(() => Assert.Equal(3, answer));
 }
