@@ -21,7 +21,7 @@ E.g. instead of typing out the Given, When, And, Then longhand, you can just wri
     .f(() => results.Should().ContainItemsAssignableTo<PassedResult>());
 ```
 
-E.g. instead of using Given, When, Then, you may choose to use another vocabulary, such as Arrange, Act, Assert (3A's)
+or instead of using Given, When, Then, you may choose to use another vocabulary, such as Arrange, Act, Assert (3A's)
 
 ```csharp
 "Arrange"
