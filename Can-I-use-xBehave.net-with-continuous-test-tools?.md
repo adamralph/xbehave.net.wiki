@@ -7,7 +7,6 @@ NCrunch works fine with xBehave.net after jumping through one relatively painles
 public void HelloNCrunch()
 {
 }
-}
 ```
 
 ### ContinuousTests a.k.a MightyMoose a.k.a AutoTest
