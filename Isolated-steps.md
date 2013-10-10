@@ -34,4 +34,4 @@ The test output looks like this:
 
 ![xbehave.xunit.console.html.isolated.step.png](http://xbehave.github.io/img/xbehave.xunit.console.html.isolated.step.png)
 
-The first context contains all steps up to and including the isolated step. The second context contains all the steps except the isolated step. The context number is indicated by the second number in the three part numeric.
+The first context contains all steps up to and including the isolated step. The second context contains all the steps except the isolated step. The context number is indicated by the second number in the [[three part numeric|Running-scenarios#three-part-numeric]].
