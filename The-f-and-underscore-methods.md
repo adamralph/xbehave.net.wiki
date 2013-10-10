@@ -62,3 +62,36 @@ or xSpec style:
 ```
 
 You can also take this a step further and define your own syntax, see [[Extending xBehave.net]].
+
+### Add your own method ###
+
+If `f` and `_` are not to your taste, it's trivial to add your own synonym(s). E.g.
+
+```csharp
+public static class MyExtensions
+{
+    public static IStep x(this string text, Action body)
+    {
+        return text.f(body);
+    }
+
+    public static IStep ʃ(this string text, Action body)
+    {
+        return text.f(body);
+    }
+
+    public static IStep σʃσ(this string text, Action body)
+    {
+        return text.f(body);
+    }
+
+    public static IStep 梟(this string text, Action body)
+    {
+        return text.f(body);
+    }
+
+    public static IStep χ(this string text, Action body)
+    {
+        return text.f(body);
+    }
+}
