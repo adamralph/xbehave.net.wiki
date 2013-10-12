@@ -61,37 +61,4 @@ or xSpec style:
     .f(() => Assert.Equal(3, answer));
 ```
 
-You can also take this a step further and define your own syntax, see [[Extending xBehave.net]].
-
-### Add your own method ###
-
-If `f` and `_` are not to your taste, it's trivial to add your own synonym(s). E.g.
-
-```csharp
-public static class MyExtensions
-{
-    public static IStep x(this string text, Action body)
-    {
-        return text.f(body);
-    }
-
-    public static IStep ʃ(this string text, Action body)
-    {
-        return text.f(body);
-    }
-
-    public static IStep σʃσ(this string text, Action body)
-    {
-        return text.f(body);
-    }
-
-    public static IStep 梟(this string text, Action body)
-    {
-        return text.f(body);
-    }
-
-    public static IStep χ(this string text, Action body)
-    {
-        return text.f(body);
-    }
-}
+You can take this a step further and [[define your own method|Adding a custom step method]] or even [[define your own syntax|Extending xBehave.net]].
