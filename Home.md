@@ -14,4 +14,5 @@ xBehave.net is not restricted to Cucumber's "Given When Then Gherkin" language. 
 
 * [[Quickstart]]
 * [[Documentation]]
+* [[Extending xBehave.net]]
 * [[FAQ]]
