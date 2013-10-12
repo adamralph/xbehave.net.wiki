@@ -1,2 +1,2 @@
-* [[Define a custom step method]]
-* [[Define a custom syntax]]
+* [[Defining a custom step method]]
+* [[Defining a custom syntax]]
