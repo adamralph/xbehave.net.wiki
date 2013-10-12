@@ -8,4 +8,3 @@
 * [[Teardown]]
 * [[Skipping steps and scenarios]]
 * [[Timeouts]]
-* [[Extending xBehave.net]]
