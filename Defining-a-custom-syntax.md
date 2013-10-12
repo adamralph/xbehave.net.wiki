@@ -1,6 +1,6 @@
 Extending xBehave.net is very easy. It is itself an extension to xUnit.net and has been built with extensibility in mind.
 
-For example, the default syntax in xBehave.net is Given, When, Then but this is easy to change. You can of course use the [[f or _|The f and underscore methods]] methods (or [[define a custom method|Adding a custom step method]]) but you can also define your own entire syntax. You can even inherit from the `[Scenario]` attribute to provide your own alternative language for the 'scenario' concept.
+For example, the default syntax in xBehave.net is Given, When, Then but this is easy to change. You can of course use the [[f or _|The f and underscore methods]] methods (or [[define a custom method|defining a custom step method]]) but you can also define your own entire syntax. You can even inherit from the `[Scenario]` attribute to provide your own alternative language for the 'scenario' concept.
 
 E.g. adding xSpec style Establish, Because and It methods and Spec naming.
 
