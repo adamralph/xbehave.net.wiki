@@ -11,6 +11,7 @@
   * [[Skipping steps and scenarios]]
   * [[Timeouts]]
   * [[Extending xBehave.net]]
+    * [[Adding a custom step method]]
 * [[FAQ]]
   * [[What kind of tests can I write using xbehave.net?]]
   * [[Can I use xBehave.net with isolation (faking/mocking/substitution) libraries?]]
