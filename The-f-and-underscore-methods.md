@@ -61,4 +61,4 @@ or xSpec style:
     .f(() => Assert.Equal(3, answer));
 ```
 
-You can take this a step further and [[define a custom method|define a custom step method]] or even [[define a custom syntax|define a custom syntax]].
+You can take this a step further and [[define your own method|defining a custom step method]] or even [[define your own entire syntax|defining a custom syntax]].
