@@ -80,7 +80,7 @@ As in [Cucumber](https://github.com/cucumber/cucumber/wiki/Feature-Introduction)
 The `[Scenario]` attribute marks the method as a scenario and is the equivalent of the xUnit.net `[Fact]` and NUnit `[Test]` attributes. The name of the scenario is the method name.
 
 ### Parameters ###
-The parameters of the method are simply a convenient way of declaring the variables which will be used within the scenario steps. The method will be invoked with default values passed for each parameter, i.e. `null` for reference types and zero values for value types. You can also supply example values for these parameters for executing scenarios in a data-driven/spec by example manner (see [[Scenarios with examples]]). If you don't want to declare your variables as parameters in this way, you can declare them within the scenario body instead. E.g.
+The parameters of the scenario method are simply a convenient way of declaring the variables which will be used within the scenario steps. The method will be invoked with default values passed for each parameter, i.e. `null` for reference types and zero values for value types. You can also supply example values for these parameters for executing scenarios in a data-driven/spec by example manner (see [[Scenarios with examples]]). If you don't want to declare your variables as parameters in this way, you can declare them within the scenario body instead. E.g.
 
 ```csharp
 [Scenario]
