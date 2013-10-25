@@ -19,3 +19,4 @@
   * [[Can I use xBehave.net with fluent assertion libraries?]]
   * [[Can I use xBehave.net with continuous test tools?]]
 * [[Known Issues]]
+  * [[Can't access fixture data when using IUseFixture]]
