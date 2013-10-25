@@ -13,7 +13,7 @@ public class MyFeature : IUseFixture<MyFixture>
     private static MyFixture MyFixture { get; set; }
 
     [Scenario]
-    public void HostExistsForScenario()
+    public void MyScenario()
     {
         "Given my fixture"
             .Given(() => { });
