@@ -2,4 +2,4 @@
 * [[Can I use xBehave.net with isolation (faking/mocking/substitution) libraries?]]
 * [[Can I use xBehave.net with fluent assertion libraries?]]
 * [[Can I use xBehave.net with continuous test tools?]]
-* [[Why do scenarios succeed in one test runner but fail in another?]]
+* [[Why do my tests succeed in one test runner but fail in another?]]
