@@ -2,3 +2,4 @@
 * [[Can I use xBehave.net with isolation (faking/mocking/substitution) libraries?]]
 * [[Can I use xBehave.net with fluent assertion libraries?]]
 * [[Can I use xBehave.net with continuous test tools?]]
+* [[Why do my tests run in Visual Studio/ReSharper but fail in the XUnit Console Runner?]]
