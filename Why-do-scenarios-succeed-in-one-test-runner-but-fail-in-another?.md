@@ -1,0 +1,2 @@
+Culprits found so far include:
+* `System.Diagnostics.Debugger.Break();` - most xUnit.net test runners fail when this statement is encountered. Failure is confirmed to occur when using xunit.console and [TestDriven.net](http://testdriven.net/). [ReSharper](http://www.jetbrains.com/resharper/) seems to be immune.
