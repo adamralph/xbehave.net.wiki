@@ -59,3 +59,5 @@ namespace Widget.Specs
     }
 }
 ```
+
+Note that to support [[object disposal]] and [[async steps]] you need to define overloads of each of your custom step methods as detailed in [[defining a custom step method]].
