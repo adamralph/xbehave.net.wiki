@@ -14,7 +14,7 @@ public void Addition(int x, int y, Calculator calculator, int answer)
         .And(() => y = 2);
 
     "And a calculator"
-        .And(c => calculator = new Calculator().Using(c)); // c is created by xBehave.net
+        .And(c => calculator = new Calculator().Using(c));
 
     "When I add the numbers together"
         .When(() => answer = calculator.Add(x, y));
@@ -23,3 +23,5 @@ public void Addition(int x, int y, Calculator calculator, int answer)
         .Then(() => Assert.Equal(3, answer));
 }
 ```
+
+`c` is a context object managed by xBehave.net. Simply pass it through to the `Using()` extension method.
