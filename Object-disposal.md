@@ -14,7 +14,7 @@ public void Addition(int x, int y, Calculator calculator, int answer)
         .And(() => y = 2);
 
     "And a calculator"
-        .And(c => calculator = new Calculator().Using(c)); // c is a context object managed by xBehave.net
+        .And(c => calculator = new Calculator().Using(c)); // c is managed by xBehave.net
 
     "When I add the numbers together"
         .When(() => answer = calculator.Add(x, y));
