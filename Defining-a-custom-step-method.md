@@ -30,7 +30,7 @@ public static class MyExtensions
 }
 ```
 
-Note that to support all types of steps, you should also provide overloads of your custom step method which accept `Action<IStepContext>`, `Func<Task>` and `Func<IStepContext, Task>`. E.g. the full set of custom step methods for `x` would be:
+Note that to support [[object disposal]] and [[async steps]] you need to provide overloads of your custom step method which accept `Action<IStepContext>`, `Func<Task>` and `Func<IStepContext, Task>`. E.g. the full set of custom step methods for `x` would be:
 
 ```csharp
 public static class MyExtensions
