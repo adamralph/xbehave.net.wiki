@@ -28,3 +28,26 @@ public static class MyExtensions
         return text.f(body);
     }
 }
+```
+
+Note that to support all types of steps, you should also provide overloads of your custom step method which accept `Action<IStepContext>`, `Func<Task>` and `Func<IStepContext, Task>`. E.g.
+
+```csharp
+public static class MyExtensions
+{
+    public static IStep x(this string text, Action<IStepContext> body)
+    {
+        return text.f(body);
+    }
+
+    public static IStep x(this string text, Func<Task> body)
+    {
+        return text.f(body);
+    }
+
+    public static IStep x(this string text, Func<IStepContext, Task> body)
+    {
+        return text.f(body);
+    }
+}
+```
