@@ -1,4 +1,4 @@
-* Ensure you are able to execute xUnit.net tests in Visual Studio (see [xUnit.net](https://xunit.codeplex.com/))
+* Ensure you are able to execute [xUnit.net](https://xunit.net/) tests in Visual Studio
 * Create a new Class Library project in Visual Studio
 * Open the package manager console
   - Tools -> Library Package Manager -> Package Manager Console
