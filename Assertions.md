@@ -1,4 +1,4 @@
-Assertions can be written using XUnit or the library of your choice (our recommendation is [FluentAssertions](https://github.com/dennisdoomen/FluentAssertions)).
+Assertions can be written using XUnit or the library of your choice (our recommendation is [FluentAssertions](https://github.com/dennisdoomen/FluentAssertions), which has some better [documentation](https://github.com/dennisdoomen/fluentassertions/wiki)).
 
 ### Examples
 ```csharp
