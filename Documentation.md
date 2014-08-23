@@ -1,5 +1,6 @@
 * [[Writing scenarios]]
 * [[Running scenarios]]
+* [[Assertions]]
 * [[The f and underscore methods]]
 * [[Scenarios with examples]]
 * [[Backgrounds]]
