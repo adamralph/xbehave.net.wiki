@@ -46,19 +46,19 @@ or instead of using Given, When, Then, you may choose to use another vocabulary,
 or xSpec style:
 ```csharp
 "Establish 1"
-    .f(() => x = 1);
+    ._(() => x = 1);
 
 "Establish 2"
-    .f(() => y = 2);
+    ._(() => y = 2);
 
 "Establish calculator"
-    .f(() => calculator = new Calculator());
+    ._(() => calculator = new Calculator());
 
 "Because I add the numbers together"
-    .f(() => answer = calculator.Add(x, y));
+    ._(() => answer = calculator.Add(x, y));
 
 "It answers 3"
-    .f(() => Assert.Equal(3, answer));
+    ._(() => Assert.Equal(3, answer));
 ```
 
 You can take this a step further and [[define your own method|defining a custom step method]] or even [[define your own entire syntax|defining a custom syntax]].
