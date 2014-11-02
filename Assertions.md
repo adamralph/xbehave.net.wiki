@@ -5,7 +5,7 @@ Assertions can be written using xUnit.net assertions or the library of your choi
 ```csharp
 // Simple assertion
 [Scenario]
-public void CreatingAnHttpWebRequest(string url, HttpWebRequest request, Exception ex)
+public void CreatingARequest(string url, HttpWebRequest request, Exception ex)
 {
     "Given a valid HTTP URL"
         .f(() => url = "http://www.example.com");
@@ -19,7 +19,7 @@ public void CreatingAnHttpWebRequest(string url, HttpWebRequest request, Excepti
 
 // Expected exception assertion
 [Scenario]
-public void CreatingAWebRequestWithAnEmptyUrl(string url, Exception ex)
+public void UsingAnEmptyUrl(string url, Exception ex)
 {
     "Given an empty URL string"
         .f(() => url = String.Empty);
@@ -38,7 +38,7 @@ using FluentAssertions;
 
 // Simple assertion
 [Scenario]
-public void CreatingAnHttpWebRequest(string url, HttpWebRequest request, Exception ex)
+public void CreatingARequest(string url, HttpWebRequest request, Exception ex)
 {
     "Given a valid HTTP URL"
         .f(() => url = "http://www.example.com");
@@ -52,7 +52,7 @@ public void CreatingAnHttpWebRequest(string url, HttpWebRequest request, Excepti
 
 // Expected exception assertion
 [Scenario]
-public void CreatingAWebRequestWithAnEmptyUrlString(string url, Exception ex)
+public void UsingAnEmptyUrl(string url, Exception ex)
 {
     "Given an empty URL string"
         .f(() => url = String.Empty);
