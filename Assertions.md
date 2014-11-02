@@ -22,13 +22,13 @@ public void CreatingAnHttpWebRequest(string url, HttpWebRequest request, Excepti
 public void CreatingAWebRequestWithAnEmptyUrl(string url, Exception ex)
 {
     "Given an empty URL string"
-        .Given(() => url = String.Empty);
+        .f(() => url = String.Empty);
 
     "When create a web request"
-        .When(() => ex = Record.Exception(() => WebRequest.Create(url)));
+        .f(() => ex = Record.Exception(() => WebRequest.Create(url)));
 
     "Then a UriFormatException is thrown"
-        .Then(() => Assert.IsType<UriFormatException>(ex));
+        .f(() => Assert.IsType<UriFormatException>(ex));
 }
 ```
 #### Using FluentAssertions assertion
@@ -55,12 +55,12 @@ public void CreatingAnHttpWebRequest(string url, HttpWebRequest request, Excepti
 public void CreatingAWebRequestWithAnEmptyUrlString(string url, Exception ex)
 {
     "Given an empty URL string"
-        .Given(() => url = String.Empty);
+        .f(() => url = String.Empty);
 
     "When I add a site"
-        .When(() => ex = Record.Exception(() => WebRequest.Create(url)));
+        .f(() => ex = Record.Exception(() => WebRequest.Create(url)));
 
     "Then a UriFormatException is thrown"
-        .Then(() => ex.Should().BeOfType<UriFormatException>());
+        .f(() => ex.Should().BeOfType<UriFormatException>());
 }
 ```
