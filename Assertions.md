@@ -5,13 +5,13 @@ Assertions can be written using xUnit.net assertions or the library of your choi
 ```csharp
 // Simple assertion
 [Scenario]
-public void CreatingARequest(string url, HttpWebRequest request, Exception ex)
+public void CreatingARequest(string url, HttpWebRequest request)
 {
     "Given a valid HTTP URL"
         .f(() => url = "http://www.example.com");
 
     "When I create an HTTP web request"
-        .f(() => request = (HttpWebRequest) WebRequest.Create(url));
+        .f(() => request = (HttpWebRequest)WebRequest.Create(url));
 
     "Then the user agent is null"
         .f(() => Assert.Null(request.UserAgent));
@@ -38,13 +38,13 @@ using FluentAssertions;
 
 // Simple assertion
 [Scenario]
-public void CreatingARequest(string url, HttpWebRequest request, Exception ex)
+public void CreatingARequest(string url, HttpWebRequest request)
 {
     "Given a valid HTTP URL"
         .f(() => url = "http://www.example.com");
 
     "When I create an HTTP web request"
-        .f(() => request = (HttpWebRequest) WebRequest.Create(url));
+        .f(() => request = (HttpWebRequest)WebRequest.Create(url));
 
     "Then the user agent is null"
         .f(() => request.UserAgent.Should().BeNull());
