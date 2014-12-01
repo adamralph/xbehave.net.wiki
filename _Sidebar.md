@@ -23,3 +23,4 @@
   * [[Why do my tests succeed in one test runner but fail in another?]]
 * [[Known Issues]]
   * [[Can't access fixture data when using IUseFixture]]
+  * [[A test class instance is created for each step]]
