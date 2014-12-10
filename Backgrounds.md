@@ -10,39 +10,39 @@ public class CalculatorFeature
     public void Background()
     {
         "Given a calculator"
-            .Given(() => this.calculator = new Calculator());
+            .f(() => this.calculator = new Calculator());
     }
 
     [Scenario]
     public void Addition(int x, int y, int answer)
     {
         "Given the number 1"
-            .Given(() => x = 1);
+            .f(() => x = 1);
 
         "And the number 2"
-            .And(() => y = 2);
+            .f(() => y = 2);
 
         "When I add the numbers together"
-            .When(() => answer = calculator.Add(x, y));
+            .f(() => answer = calculator.Add(x, y));
 
         "Then the answer is 3"
-            .Then(() => Assert.Equal(3, answer));
+            .f(() => Assert.Equal(3, answer));
     }
 
     [Scenario]
     public void Multiplication(int x, int y, int answer)
     {
         "Given the number 2"
-            .Given(() => x = 2);
+            .f(() => x = 2);
 
         "And the number 3"
-            .And(() => y = 3);
+            .f(() => y = 3);
 
         "When I multiply the numbers together"
-            .When(() => answer = calculator.Multiply(x, y));
+            .f(() => answer = calculator.Multiply(x, y));
 
         "Then the answer is 6"
-            .Then(() => Assert.Equal(6, answer));
+            .f(() => Assert.Equal(6, answer));
     }
 }
 ```
