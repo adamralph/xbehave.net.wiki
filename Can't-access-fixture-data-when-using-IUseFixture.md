@@ -16,13 +16,13 @@ public class MyFeature : IUseFixture<MyFixture>
     public void MyScenario()
     {
         "Given my fixture"
-            .Given(() => { });
+            .f(() => { });
 
         "When..."
-            .Then(() => ...);
+            .f(() => ...);
 
         "Then..."
-            .And(() => ...);
+            .f(() => ...);
     }
 }
 ```
