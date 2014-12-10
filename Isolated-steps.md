@@ -6,23 +6,23 @@ E.g.
 public void Addition(int x, int y, Calculator calculator, int answer)
 {
     "Given the number 1"
-        .Given(() => x = 1);
+        .f(() => x = 1);
 
     "And the number 2"
-        .And(() => y = 2);
+        .f(() => y = 2);
 
     "And a calculator"
-        .And(() => calculator = new Calculator());
+        .f(() => calculator = new Calculator());
 
     "When I add the numbers together"
-        .When(() => answer = calculator.Add(x, y));
+        .f(() => answer = calculator.Add(x, y));
 
     "Then the answer is one less than 4"
-        .Then(() => Assert.Equal(4, ++answer))
+        .f(() => Assert.Equal(4, ++answer))
         .InIsolation();
 
     "And the answer is 3"
-        .And(() => Assert.Equal(3, answer));
+        .f(() => Assert.Equal(3, answer));
 }
 ```
 
