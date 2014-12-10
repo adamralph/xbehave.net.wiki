@@ -9,7 +9,7 @@ This includes, but is not restricted to:
 
 When an xBehave.net scenario is executed, an xUnit.net test command is generated for each step in the scenario. The scenario only succeeds if every step succeeds.
 
-As soon as one step fails, all remaining steps in the scenario are not executed and are marked as failures. This behaviour can be overridden, see [[Continuing step execution after failure]].
+As soon as one step fails, all remaining steps in the scenario are not executed and are marked as failures.
 
 ### Output
 If the example shown in [[Quickstart]] is executed using xunit.console.clr4.exe, the html output is as follows:-
