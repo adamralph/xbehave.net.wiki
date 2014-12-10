@@ -1,8 +1,8 @@
 Extending xBehave.net is very easy. It is itself an extension to xUnit.net and has been built with extensibility in mind.
 
-For example, the default syntax in xBehave.net is `f()` but this is easy to change. You can of course use the [[_|The f and underscore methods]] method (or [[define a custom method|defining a custom step method]]) but you can also define your own entire syntax. You can even inherit from the `[Scenario]` attribute to provide your own alternative language for the 'scenario' concept.
+For example, the default syntax in xBehave.net is `f()` but this is easy to change. You can of course use the [[_|The f and underscore methods]] method (or [[define a custom method|defining a custom step method]]) but you can also define your own entire syntax. E.g. you can even inherit from the `[Scenario]` attribute to provide your own alternative language for the 'scenario' concept.
 
-E.g. adding xSpec style `Establish`, `Because` and `It` methods and a `[Spec]` attribute.
+E.g. adding xSpec style `Do` and a `[Spec]` attribute.
 
 ```csharp
 namespace Widget.Specs
@@ -26,13 +26,13 @@ namespace Widget.Specs
         public void When1And2AreAdded(Calculator calculator, int answer)
         {
             "Establish a calculator"
-                .Establish(() => calculator = new Calculator());
+                .Do(() => calculator = new Calculator());
 
             "Because I add 1 and 2 together"
-                .Because(() => answer = calculator.Add(1, 2));
+                .Do(() => answer = calculator.Add(1, 2));
 
             "It answers 3"
-                .It(() => answer.Should().Be(3));
+                .Do(() => answer.Should().Be(3));
         }
     }
 
@@ -42,17 +42,7 @@ namespace Widget.Specs
 
     public static class XSpecExtensions
     {
-        public static IStep Establish(this string text, Action body)
-        {
-            return text.f(body);
-        }
-
-        public static IStep Because(this string text, Action body)
-        {
-            return text.f(body);
-        }
-
-        public static IStep It(this string text, Action body)
+        public static IStep Do(this string text, Action body)
         {
             return text.f(body);
         }
