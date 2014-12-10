@@ -8,19 +8,19 @@ E.g. let us imagine our `Calculator` is some bizarre steampunk museum piece whic
 public void Addition(int x, int y, Calculator calculator, int answer)
 {
     "Given the number 1"
-        .Given(() => x = 1);
+        .f(() => x = 1);
 
     "And the number 2"
-        .And(() => y = 2);
+        .f(() => y = 2);
 
     "And a calculator"
-        .And(c => calculator = new Calculator().Using(c));
+        .f(c => calculator = new Calculator().Using(c));
 
     "When I add the numbers together"
-        .When(() => answer = calculator.Add(x, y));
+        .f(() => answer = calculator.Add(x, y));
 
     "Then the answer is 3"
-        .Then(() => Assert.Equal(3, answer));
+        .f(() => Assert.Equal(3, answer));
 }
 ```
 
