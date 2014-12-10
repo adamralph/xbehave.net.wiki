@@ -1,6 +1,6 @@
 * [[Quickstart]]
 * [[Documentation]]
-  * [[Changes in V2]]
+  * [[Changes in version 2.0]]
   * [[Writing scenarios]]
   * [[Running scenarios]]
   * [[Assertions]]
