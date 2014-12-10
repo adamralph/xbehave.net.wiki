@@ -9,6 +9,6 @@
 * `Given()`, `When()`, `Then()`, `And()` and `But()`. Use `f()` or `_()` instead.
 * [[Timeouts]] have been removed under the same rationale used for [xUnit.net](http://xunit.github.io/docs/test-migration.html).
 * [[Isolated steps]] have been removed as this is a rarely (if ever) used feature that adds considerable implementation overhead.
-* [[Object disposal]] without passing a context object to `Using()` (already deprecated in 1.0).
+* [[Object disposal]] without passing a context object to `Using()` (already deprecated in 1.x).
 * An undocumented feature which allows global continuation of step execution when certain types of step fail.
 * An undocumented feature which allows omission of arguments from scenario names in test output.
