@@ -1,4 +1,4 @@
-*Removed in version 2.0*
+*This feature has been removed in version 2.0.*
 
 xBehave.net provides the ability to specify a timeout for a given step.
 
