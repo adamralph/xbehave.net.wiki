@@ -3,7 +3,7 @@
 * Support for all platforms supported by xUnit.net 2.0 (Desktop .NET 4.5+, Windows 8.1+ (Universal), Windows Phone 8 (Silverlight), Windows Phone 8.1+ (Universal), MonoTouch, MonoAndroid, Xamarin.iOS, Portable Libraries (supporting Profile259), ASP.NET vNext.) *(Work in progress - the current pre-release package only supports Desktop .NET 4.5+.)*
 
 ### Changed
-* [[Object disposal]] and [[Teardown]] is no longer performed in a separate test. Failure will be communicated in the same way that xUnit.net 2.0 communicates failure to run the `After()` method of a `BeforeAfterTestAttribute`, i.e. a failed test will be shown in the case, in addition to the usual tests which are generated from the scenario.
+* [[Object disposal]] and [[Teardown]] is no longer performed in a separate test. Failure will be communicated in the same way that xUnit.net 2.0 communicates failure to run the `After()` method of a `BeforeAfterTestAttribute`, i.e. an extra failed test will be shown in addition to the usual tests which are generated from the scenario.
 
 ### Removed
 * `Given()`, `When()`, `Then()`, `And()` and `But()`. Use `f()` or `_()` instead.
