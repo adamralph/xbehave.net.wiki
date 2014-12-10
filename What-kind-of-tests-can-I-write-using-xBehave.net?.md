@@ -1,7 +1,8 @@
 Simple answer: any you like.
 
 xBehave.net is being used productively to write:
-* unit tests
+* 'unit' tests
+* component tests
 * acceptance tests
 * integration tests
 * browser automation tests
