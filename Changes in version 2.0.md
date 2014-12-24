@@ -6,6 +6,7 @@
 
 ### Changed
 * [[Object disposal]] and [[Teardown]] is no longer performed in a separate test. Failure will be communicated in the same way that xUnit.net 2.0 communicates failure to run the `After()` method of a `BeforeAfterTestAttribute`, i.e. an extra failed test will be shown in addition to the usual tests which are generated from the scenario.
+* The `Before()` and `After()` methods of a `BeforeAfterTestAttribute` are now called before and after each scenario is run. In xBehave.net 1.0, these methods were called before and after each step within a scenario was run.
 
 ### Removed
 * `Given()`, `When()`, `Then()`, `And()` and `But()`. Use `f()` or `_()` instead.
