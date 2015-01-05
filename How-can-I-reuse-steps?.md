@@ -35,8 +35,9 @@ public class UltraCoolFeature
 ```C#
 public static class Then
 {
-    // NOTE: Do NOT mark this with a scenario attribute,
-    // otherwise it will be discovered by the test runner and executed as an independent scenario
+    // NOTE: Do NOT mark this with a scenario attribute
+    // otherwise it will be discovered by the test runner
+    // and executed as an independent scenario
     public static void CoolOutcomes(Baz result)
     {
         "Then..."
