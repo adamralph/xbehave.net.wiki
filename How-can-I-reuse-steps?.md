@@ -12,7 +12,7 @@ public class ReallyCoolFeature
     {
         "Given..."
             .f(() => ...);
-        "When...
+        "When..."
             .f(() => ...);
         Then.CoolOutcomes(result);
     }
@@ -26,7 +26,7 @@ public class UltraCoolFeature
     {
         "Given..."
             .f(() => ...);
-        "When...
+        "When..."
             .f(() => ...);
         Then.CoolOutcomes(result);
     }
@@ -41,7 +41,7 @@ public static class Then
     {
         "Then..."
             .f(() => ...);
-        "And...
+        "And..."
             .f(() => ...);
     }
 }
