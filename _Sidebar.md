@@ -22,6 +22,7 @@
   * [[Can I use xBehave.net with fluent assertion libraries?]]
   * [[Can I use xBehave.net with continuous test tools?]]
   * [[Why do my tests succeed in one test runner but fail in another?]]
+  * [[How can I reuse steps?]]
 * [[Known Issues]]
   * [[Can't access fixture data when using IUseFixture]]
   * [[A test class instance is created for each step]]
