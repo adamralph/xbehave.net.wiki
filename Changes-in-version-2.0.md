@@ -1,5 +1,5 @@
 ### New
-* Based on xUnit 2.0 (currently pre-release) and supporting all new xUnit.net 2.0 features.
+* Based on xUnit 2.0 and supporting all new xUnit.net 2.0 features.
 * Support for all platforms supported by xUnit.net 2.0 (Desktop .NET 4.5+, Windows 8.1+ (Universal)\*, Windows Phone 8+ (Silverlight)\*, Windows Phone 8.1+ (Universal)\*, MonoTouch\*\*, MonoAndroid\*\*, Xamarin.iOS\*\*, ASP.NET vNext\*\*). 
 
 \**Work in progress - untested, but provided in the current pre-release package.*
