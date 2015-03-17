@@ -2,7 +2,7 @@
 * Based on xUnit 2.0 and supporting all new xUnit.net 2.0 features.
 * Support for all platforms supported by xUnit.net 2.0 (Desktop .NET 4.5+, Windows 8.1+ (Universal)\*, Windows Phone 8+ (Silverlight)\*, Windows Phone 8.1+ (Universal)\*, MonoTouch\*, MonoAndroid\*, Xamarin.iOS\*). 
 
-\**Work in progress - not yet provided in the current pre-release package.*
+\* *Work in progress - not yet provided in the current pre-release package.*
 
 ### Changed
 * [[Object disposal]] and [[Teardown]] is no longer performed in a separate test. Failure will be communicated in the same way that xUnit.net 2.0 communicates failure to run the `After()` method of a `BeforeAfterTestAttribute`, i.e. an extra failed test will be shown in addition to the usual tests which are generated from the scenario.
