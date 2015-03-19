@@ -5,7 +5,7 @@
 \* *Work in progress - not yet provided in the current pre-release package.*
 
 ### Changed
-* [[Object disposal]] and [[Teardown]] are no longer represented as a separate test unless an exception is thrown during their execution.
+* [[Object disposal]] and [[Teardown]] are no longer represented as a separate test unless an exception is thrown during their execution. This aligns with the xUnit.net 2.0 approach of showing an extra failed test when test clean up fails.
 * The `Before()` and `After()` methods of a `BeforeAfterTestAttribute` are now called before and after each scenario is run. In xBehave.net 1.0, these methods were called before and after each step within a scenario was run.
 
 ### Removed
