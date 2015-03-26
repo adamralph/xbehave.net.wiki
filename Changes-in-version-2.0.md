@@ -3,7 +3,7 @@
 * `x()`, an alternative to `f()` and `_()`.\*
 
 ### Changed
-* When a step fails, all following steps in the scenario are reported as skipped. In xBehave.net 1.x, all following steps in the scenario were reported as failed. As in xBehave.net 1.x, steps defined in [[Backgrounds]] are treated as if they are part of the scenario.
+* When a step fails, all following steps in the scenario are reported as skipped. In xBehave.net 1.x, all following steps in the scenario were reported as failed. Steps defined in [[Backgrounds]] are treated as if they are part of the scenario, just as they were in xBehave.net 1.x.
 * The `Before()` and `After()` methods of a `BeforeAfterTestAttribute` are now called before and after each scenario is run. In xBehave.net 1.x, these methods were called before and after each step within a scenario was run.
 * [[Object disposal]] and [[Teardown]] are no longer represented as a separate test unless they fail. This aligns with the behaviour of most xUnit.net 2.0 runners which show an extra failed test when test clean up fails.
 
