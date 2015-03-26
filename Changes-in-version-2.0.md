@@ -1,6 +1,5 @@
 ### New
 * Based on xUnit.net 2.0 and supports all new xUnit.net 2.0 features.
-* Official support for Mono.\*
 * `x()`, an alternative to `f()` and `_()`.\*
 
 ### Changed
