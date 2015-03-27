@@ -25,3 +25,7 @@ public void Addition(int x, int y, Calculator calculator, int answer)
 ```
 
 `c` is a context object managed by xBehave.net. Simply pass it through to the `Using()` extension method.
+
+### Deprecated overload
+
+In xBehave.net 1.x, there is a parameterless overload of `Using()`. This has been deprecated and **should not be used**. The problem with this overload is that it works for the simple case, but for an `async` step, or a step with a [[Timeout|Timeouts]], disposal of the registered object **does not occur**.
