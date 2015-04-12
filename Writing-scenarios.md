@@ -88,7 +88,7 @@ public void Addition()
 {
     var x = 0;
     var y = 0;
-    var calculator = null;
+    Calculator calculator = null;
     var answer = 0;
     ...
 ```
