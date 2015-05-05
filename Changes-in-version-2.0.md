@@ -1,5 +1,5 @@
 ### New
-* Based on xUnit.net 2.0 and supports all new xUnit.net 2.0 features.
+* Based on xUnit.net 2.0 and supports all new xUnit.net 2.0 features ([#51](https://github.com/xbehave/xbehave.net/issues/51)).
 * `IStepContext` metadata ([#146](https://github.com/xbehave/xbehave.net/issues/146)).
 * `ContinueOnFailure()` step builder method to indicate that execution of subsequent steps should continue even if the step fails ([#247](https://github.com/xbehave/xbehave.net/issues/146)).
 * `x()`, an alternative to `f()` and `_()` ([#238](https://github.com/xbehave/xbehave.net/issues/238)).
