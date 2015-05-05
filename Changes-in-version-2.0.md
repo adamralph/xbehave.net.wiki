@@ -1,5 +1,6 @@
 ### New
 * Based on xUnit.net 2.0 and supports all new xUnit.net 2.0 features.
+* `IStepContext` metadata ([#146](https://github.com/xbehave/xbehave.net/issues/146)).
 * `x()`, an alternative to `f()` and `_()`.
 
 ### Changed
