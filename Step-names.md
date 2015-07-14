@@ -53,3 +53,5 @@ or xSpec style:
 "It answers 3"
     ._(() => Assert.Equal(3, answer));
 ```
+
+You [[can even extend xBehave.net|Extending xBehave.net]] with method and attribute names which are better suited to your chosen vocabulary.
