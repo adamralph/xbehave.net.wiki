@@ -16,16 +16,12 @@ As soon as one step fails, all remaining steps in the scenario are not executed 
 ### Output
 If the example shown in [[Quickstart]] is executed using xunit.console.exe, the html output is as follows:-
 
-![http://xbehave.github.io/img/xbehave.xunit.console.html.png](http://xbehave.github.io/img/xbehave.xunit.console.html.png)
-
 Depending on how your test runner works, you may have an equivalent output in a GUI or in the VS console.
 
 The name of each test command consists of the containing type name, scenario name, a number used for ordering the output (see below) and the step description.
 
 ### Failure
 If a step fails, you will see a message identifying that step and all subsequent steps will be skipped. E.g.
-
-![http://xbehave.github.io/img/xbehave.xunit.console.html.fail.png](http://xbehave.github.io/img/xbehave.xunit.console.html.fail.png)
 
 ### Ordering number
 
