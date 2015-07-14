@@ -8,13 +8,13 @@ Assertions can be written using xUnit.net assertions or the library of your choi
 public void CreatingARequest(string url, HttpWebRequest request)
 {
     "Given a valid HTTP URL"
-        .f(() => url = "http://www.example.com");
+        .x(() => url = "http://www.example.com");
 
     "When I create an HTTP web request"
-        .f(() => request = (HttpWebRequest)WebRequest.Create(url));
+        .x(() => request = (HttpWebRequest)WebRequest.Create(url));
 
     "Then the user agent is null"
-        .f(() => Assert.Null(request.UserAgent));
+        .x(() => Assert.Null(request.UserAgent));
 }
 
 // Expected exception assertion
@@ -22,13 +22,13 @@ public void CreatingARequest(string url, HttpWebRequest request)
 public void UsingAnEmptyUrl(string url, Exception ex)
 {
     "Given an empty URL string"
-        .f(() => url = String.Empty);
+        .x(() => url = String.Empty);
 
     "When create a web request"
-        .f(() => ex = Record.Exception(() => WebRequest.Create(url)));
+        .x(() => ex = Record.Exception(() => WebRequest.Create(url)));
 
     "Then a UriFormatException is thrown"
-        .f(() => Assert.IsType<UriFormatException>(ex));
+        .x(() => Assert.IsType<UriFormatException>(ex));
 }
 ```
 #### Using FluentAssertions assertion
@@ -41,13 +41,13 @@ using FluentAssertions;
 public void CreatingARequest(string url, HttpWebRequest request)
 {
     "Given a valid HTTP URL"
-        .f(() => url = "http://www.example.com");
+        .x(() => url = "http://www.example.com");
 
     "When I create an HTTP web request"
-        .f(() => request = (HttpWebRequest)WebRequest.Create(url));
+        .x(() => request = (HttpWebRequest)WebRequest.Create(url));
 
     "Then the user agent is null"
-        .f(() => request.UserAgent.Should().BeNull());
+        .x(() => request.UserAgent.Should().BeNull());
 }
 
 // Expected exception assertion
@@ -55,12 +55,12 @@ public void CreatingARequest(string url, HttpWebRequest request)
 public void UsingAnEmptyUrl(string url, Exception ex)
 {
     "Given an empty URL string"
-        .f(() => url = String.Empty);
+        .x(() => url = String.Empty);
 
     "When I add a site"
-        .f(() => ex = Record.Exception(() => WebRequest.Create(url)));
+        .x(() => ex = Record.Exception(() => WebRequest.Create(url)));
 
     "Then a UriFormatException is thrown"
-        .f(() => ex.Should().BeOfType<UriFormatException>());
+        .x(() => ex.Should().BeOfType<UriFormatException>());
 }
 ```
