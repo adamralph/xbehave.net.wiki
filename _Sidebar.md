@@ -5,7 +5,7 @@
   * [[Writing scenarios]]
   * [[Running scenarios]]
   * [[Assertions]]
-  * [[The x, f and underscore methods]]
+  * [[The x, f and _ methods]]
   * [[Scenarios with examples]]
   * [[Backgrounds]]
   * [[Async steps]]
