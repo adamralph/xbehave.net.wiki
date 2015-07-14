@@ -5,6 +5,7 @@
   * [[Writing scenarios]]
   * [[Running scenarios]]
   * [[Assertions]]
+  * [[Step names]]
   * [[The x, f and _ methods]]
   * [[Scenarios with examples]]
   * [[Backgrounds]]
