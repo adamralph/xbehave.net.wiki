@@ -1,36 +1,32 @@
-xBehave.net scenarios can be run using any tooling which is capable of running [xUnit.net](http://xunit.net) tests.
+Since xBehave.net is an extension to [xUnit.net](http://xunit.net), xBehave.net scenarios can be run using any tooling which is capable of running xUnit.net tests.
 
 This includes, but is not restricted to:
 
-* xUnit.net console or GUI ([download](https://xunit.codeplex.com/) or install via [NuGet](https://www.nuget.org/packages/xunit.runners))
+* xUnit.net runners
+ * [Console](https://www.nuget.org/packages/xunit.runner.console)
+ * [Visual Studio](https://www.nuget.org/packages/xunit.runner.visualstudio)
+ * [MSBuild](https://www.nuget.org/packages/xunit.runner.msbuild)
 * [TestDriven.Net](http://testdriven.net/)
-* [ReSharper](http://www.jetbrains.com/resharper/)
-* [Unit Test Explorer in Visual Studio 2012 or later](http://visualstudiogallery.msdn.microsoft.com/463c5987-f82b-46c8-a97e-b1cde42b9099)
+* [NCrunch](http://www.ncrunch.net/)
 
-When an xBehave.net scenario is executed, an xUnit.net test command is generated for each step in the scenario. The scenario only succeeds if every step succeeds.
+When an xBehave.net scenario is executed, an xUnit.net test is generated for each step in the scenario. The scenario only succeeds if every step succeeds.
 
-As soon as one step fails, all remaining steps in the scenario are not executed and are marked as failures.
+As soon as one step fails, all remaining steps in the scenario are not executed and are reported as skipped.
 
 ### Output
-If the example shown in [[Quickstart]] is executed using xunit.console.clr4.exe, the html output is as follows:-
+If the example shown in [[Quickstart]] is executed using xunit.console.exe, the html output is as follows:-
 
 ![xbehave.xunit.console.html.png](http://xbehave.github.io/img/xbehave.xunit.console.html.png)
 
 Depending on how your test runner works, you may have an equivalent output in a GUI or in the VS console.
 
-The name of each test command consists of the containing type name, scenario name, a three part numeric used for ordering the output (see below) and the step description.
+The name of each test command consists of the containing type name, scenario name, a number used for ordering the output (see below) and the step description.
 
 ### Failure
-If a step fails, you will see a message identifying that step and all subsequent steps which were also marked as failures. E.g.
+If a step fails, you will see a message identifying that step and all subsequent steps will be skipped. E.g.
 
 ![xbehave.xunit.console.html.fail.png](http://xbehave.github.io/img/xbehave.xunit.console.html.fail.png)
 
-### Three part numeric
+### Ordering number
 
-The three part numeric is used to order the test output and is in the form `{method call #}.{isolated step #}.{step #}`.
-
-The first number is incremented for each set of example values passed to the scenario method (see [[Scenarios with examples]]). If there are are no example values then this is always `01`.
-
-The second number is incremented each time an isolated step is encountered and executed (see [[Isolated steps]]). If there are no isolated steps then this is always `01`.
-
-The third number is incremented for each step.
+The ordering number is used to order steps in the test output. It starts at 1 and is incremented for each step in a scenario. It is shown with a single leading zero so that up to 99 steps are ordered correctly within a scenario.
