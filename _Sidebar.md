@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Quickstart]]
 * [[Documentation]]
   * [[Changes in version 2.0]]
