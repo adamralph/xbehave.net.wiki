@@ -3,7 +3,7 @@ If the [[x, f and _|The x, f and _ methods]] methods are not to your taste, it's
 ```csharp
 public static class MyExtensions
 {
-    public static IStep x(this string text, Action body)
+    public static IStep o(this string text, Action body)
     {
         return text.f(body);
     }
@@ -30,27 +30,27 @@ public static class MyExtensions
 }
 ```
 
-Note that to support [[object disposal]] and [[async steps]] you need to provide overloads of your custom step method which accept `Action<IStepContext>`, `Func<Task>` and `Func<IStepContext, Task>`. E.g. the full set of custom step methods for `x` would be:
+Note that to support [[object disposal]] and [[async steps]] you need to provide overloads of your custom step method which accept `Action<IStepContext>`, `Func<Task>` and `Func<IStepContext, Task>`. E.g. the full set of custom step methods for `o` would be:
 
 ```csharp
 public static class MyExtensions
 {
-    public static IStep x(this string text, Action body)
+    public static IStep o(this string text, Action body)
     {
         return text.f(body);
     }
 
-    public static IStep x(this string text, Action<IStepContext> body)
+    public static IStep o(this string text, Action<IStepContext> body)
     {
         return text.f(body);
     }
 
-    public static IStep x(this string text, Func<Task> body)
+    public static IStep o(this string text, Func<Task> body)
     {
         return text.f(body);
     }
 
-    public static IStep x(this string text, Func<IStepContext, Task> body)
+    public static IStep o(this string text, Func<IStepContext, Task> body)
     {
         return text.f(body);
     }
