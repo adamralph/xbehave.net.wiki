@@ -1,27 +1,27 @@
-Like [Cucumber](https://github.com/cucumber/cucumber/wiki/Given-When-Then), xBehave.net does not make any distinction between Given, When, Then, And and But steps. It also makes no distinction between these and two other methods, `f` and `_`.
+Like [Cucumber](https://github.com/cucumber/cucumber/wiki/Given-When-Then), xBehave.net does not make any distinction between Given, When, Then, And and But steps. It also makes no distinction between these and three other methods, `x`, `f` and `_`.
 
-The `f` and `_` methods were added for two reasons:
+The `x`, `f` and `_` methods were added for two reasons:
 * Less typing
 * Custom vocabulary
 
-(`f` and `_` are interchangeable according to taste).
+(`x`, `f` and `_` are interchangeable according to taste.)
 
 E.g. instead of typing out the Given, When, And, Then longhand, you can just write:
 ```csharp
 "Given the number 1"
-    .f(() => x = 1);
+    .x(() => x = 1);
 
 "And the number 2"
-    .f(() => y = 2);
+    .x(() => y = 2);
 
 "And a calculator"
-    .f(() => calculator = new Calculator());
+    .x(() => calculator = new Calculator());
 
 "When I add the numbers together"
-    .f(() => answer = calculator.Add(x, y));
+    .x(() => answer = calculator.Add(x, y));
 
 "Then the answer is 3"
-    .f(() => Assert.Equal(3, answer));
+    .x(() => Assert.Equal(3, answer));
 ```
 
 or instead of using Given, When, Then, you may choose to use another vocabulary, such as Arrange, Act, Assert (3A's)
