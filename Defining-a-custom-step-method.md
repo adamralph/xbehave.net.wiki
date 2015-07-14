@@ -5,27 +5,27 @@ public static class MyExtensions
 {
     public static IStep o(this string text, Action body)
     {
-        return text.f(body);
+        return text.x(body);
     }
 
     public static IStep ʃ(this string text, Action body)
     {
-        return text.f(body);
+        return text.x(body);
     }
 
     public static IStep σʃσ(this string text, Action body)
     {
-        return text.f(body);
+        return text.x(body);
     }
 
     public static IStep 梟(this string text, Action body)
     {
-        return text.f(body);
+        return text.x(body);
     }
 
     public static IStep χ(this string text, Action body)
     {
-        return text.f(body);
+        return text.x(body);
     }
 }
 ```
@@ -37,22 +37,22 @@ public static class MyExtensions
 {
     public static IStep o(this string text, Action body)
     {
-        return text.f(body);
+        return text.x(body);
     }
 
     public static IStep o(this string text, Action<IStepContext> body)
     {
-        return text.f(body);
+        return text.x(body);
     }
 
     public static IStep o(this string text, Func<Task> body)
     {
-        return text.f(body);
+        return text.x(body);
     }
 
     public static IStep o(this string text, Func<IStepContext, Task> body)
     {
-        return text.f(body);
+        return text.x(body);
     }
 }
 ```
