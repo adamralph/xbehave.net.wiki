@@ -44,19 +44,19 @@ namespace Widgets.Features
         public void Addition(int x, int y, Calculator calculator, int answer)
         {
             "Given the number 1"
-                .Given(() => x = 1);
+                .x(() => x = 1);
 
             "And the number 2"
-                .And(() => y = 2);
+                .x(() => y = 2);
 
             "And a calculator"
-                .And(() => calculator = new Calculator());
+                .x(() => calculator = new Calculator());
 
             "When I add the numbers together"
-                .When(() => answer = calculator.Add(x, y));
+                .x(() => answer = calculator.Add(x, y));
 
             "Then the answer is 3"
-                .Then(() => answer.Should().Be(3));
+                .x(() => answer.Should().Be(3));
         }
     }
 }
@@ -94,6 +94,6 @@ public void Addition()
 ```
 
 ### Steps
-Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, xBehave.net does not distinguish between each type of step. It is up to you to organise them as you see fit. All the Gherkin step types, (Given, When, Then, And, But) are built in, but you don't have to use these if you don't want to. You can use the more general [[f or _|The f and underscore methods]] methods or you can even extend xBehave.net with your own vocabulary (see [[Extending xBehave.net]]).
+Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, xBehave.net does not distinguish between each type of step. It is up to you to organise them as you see fit. If you don't like the `x` method you can use [[the f or _ methods|The x, f and underscore methods]] instead or you can even extend xBehave.net with your own methods (see [[Extending xBehave.net]]).
 
 For an explanation of what happens when you run a scenario, see [[Running scenarios]].
