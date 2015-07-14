@@ -26,7 +26,7 @@ public void Addition(int x, int y, int expectedAnswer, Calculator calculator, in
 }
 ```
 results in this output:
-![xbehave.xunit.console.html.examples.png](http://xbehave.github.io/img/xbehave.xunit.console.html.examples.png)
+![xUnit.net console examples output](https://raw.githubusercontent.com/xbehave/xbehave.github.io/abaa6d351865354c6a1d9bfd19f49fa73e4b74b1/img/xbehave.xunit.console.html.examples.png)
 
 There are few things to note here:
 * Each parameter which does not have a corresponding example value (based purely on number of values/parameters) continues to have its default value passed (`null` for reference types and zero values for value types).
