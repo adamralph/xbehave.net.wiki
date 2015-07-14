@@ -21,37 +21,37 @@ Instead of using Given, When, Then, you may choose to use another vocabulary, su
 
 ```csharp
 "Arrange 1"
-    .f(() => x = 1);
+    .x(() => x = 1);
 
 "Arrange 2"
-    .f(() => y = 2);
+    .x(() => y = 2);
 
 "Arrange calculator"
-    .f(() => calculator = new Calculator());
+    .x(() => calculator = new Calculator());
 
 "Act"
-    .f(() => answer = calculator.Add(x, y));
+    .x(() => answer = calculator.Add(x, y));
 
 "Assert"
-    .f(() => Assert.Equal(3, answer));
+    .x(() => Assert.Equal(3, answer));
 ```
 
 or xSpec style:
 ```csharp
 "Establish 1"
-    ._(() => x = 1);
+    .x(() => x = 1);
 
 "Establish 2"
-    ._(() => y = 2);
+    .x(() => y = 2);
 
 "Establish calculator"
-    ._(() => calculator = new Calculator());
+    .x(() => calculator = new Calculator());
 
 "Because I add the numbers together"
-    ._(() => answer = calculator.Add(x, y));
+    .x(() => answer = calculator.Add(x, y));
 
 "It answers 3"
-    ._(() => Assert.Equal(3, answer));
+    .x(() => Assert.Equal(3, answer));
 ```
 
 You [[can even extend xBehave.net|Extending xBehave.net]] with method and attribute names which are better suited to your chosen vocabulary.
