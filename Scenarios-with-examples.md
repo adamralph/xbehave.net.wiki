@@ -31,13 +31,5 @@ results in this output:
 There are few things to note here:
 * Each parameter which does not have a corresponding example value (based purely on number of values/parameters) continues to have its default value passed (`null` for reference types and zero values for value types).
 * You are not limited to using only the `[Example]` attribute for providing values. Any attribute which inherits from the xUnit.net `[InlineData]` attribute will also work, including xUnit.net's own `[ClassData]`, `[OleDbData]`, `[SqlServerData]`, `[ExcelData]` and `[PropertyData]`.
-* Each `[Example]` effectively generates a new scenario, and the first number in the three part numeric shows the ordinal number of each scenario
+* Each `[Example]` effectively generates a new scenario
 * The example values can be injected into the step descriptions using the format `{n}` where `n` is the ordinal number of the example value.
-
-Also note that the example values are included in the test output, between the scenario name and the three part numeric. If you are taking advantage of the ability to inject the example values into the step descriptions as in the above example, the extra rendering of the example values is redundant and can be omitted.
-
-This is done by applying the attribute `[OmitArgumentsFromScenarioNames(true)]` to your scenario. Note that this attribute can be applied at the assembly, type or method level.
-
-This results in much cleaner output:
-
-![xbehave.xunit.console.html.examples.ommitted.png](http://xbehave.github.io/img/xbehave.xunit.console.html.examples.ommitted.png)
