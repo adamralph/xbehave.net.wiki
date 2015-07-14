@@ -1,4 +1,4 @@
-If the [[f and _|The-f-and-underscore-methods]] methods are not to your taste, it's trivial to define your own synonym(s). E.g.
+If the [[x, f and _|The x, f and _ methods]] methods are not to your taste, it's trivial to define your own synonym(s). E.g.
 
 ```csharp
 public static class MyExtensions
