@@ -9,7 +9,7 @@ This includes, but is not restricted to:
 * [TestDriven.Net](http://testdriven.net/)
 * [NCrunch](http://www.ncrunch.net/)
 
-When an xBehave.net scenario is executed, an xUnit.net test is generated for each step in the scenario. The scenario only succeeds if every step succeeds.
+When an xBehave.net scenario is executed an xUnit.net test is generated for each step in the scenario. The scenario only succeeds if every step succeeds.
 
 As soon as one step fails, all remaining steps in the scenario are not executed and are reported as skipped.
 
