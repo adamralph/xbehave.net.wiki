@@ -10,7 +10,6 @@
   * [[Scenarios with examples]]
   * [[Backgrounds]]
   * [[Async steps]]
-  * [[Isolated steps]]
   * [[Object disposal]]
   * [[Teardown]]
   * [[Skipping steps and scenarios]]
