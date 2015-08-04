@@ -1,4 +1,4 @@
-This problem affected xBehave.net 1.x only.
+**This problem affects xBehave.net 1.x only.**
 
 A [bug](https://github.com/xbehave/xbehave.net/issues/87) was been raised for this but it will not be fixed.
 
