@@ -7,6 +7,7 @@ This includes, but is not restricted to:
  * [Visual Studio](https://www.nuget.org/packages/xunit.runner.visualstudio)
  * [MSBuild](https://www.nuget.org/packages/xunit.runner.msbuild)
 * [TestDriven.Net](http://testdriven.net/)
+* [ReSharper](http://www.jetbrains.com/resharper/)
 * [NCrunch](http://www.ncrunch.net/)
 
 When an xBehave.net scenario is executed an xUnit.net test is generated for each step in the scenario. The scenario only succeeds if every step succeeds.
