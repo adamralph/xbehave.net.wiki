@@ -32,13 +32,15 @@ Before the steps are run, xBehave.net will identify all custom filter attributes
 For example, you may want to define a filter which ensures that after the first step beginning with "Then " has run, all subsequent steps are always run, regardless of whether a step fails:
 
 ```C#
-private sealed class ContinueAfterThenAttribute : Attribute, IFilter<IStepDefinition>
+private sealed class ContinueAfterThenAttribute
+    : Attribute, IFilter<IStepDefinition>
 {
     public IEnumerable<IStepDefinition> Filter(IEnumerable<IStepDefinition> steps)
     {
         var then = false;
         return steps.Select(step => step.OnFailure(
-            then || (then = step.Text.StartsWith("Then ", StringComparison.OrdinalIgnoreCase))
+            then || (then = step.Text.StartsWith(
+                    "Then ", StringComparison.OrdinalIgnoreCase))
             ? RemainingSteps.Run
             : RemainingSteps.Skip));
     }
@@ -68,4 +70,4 @@ public class ScenarioWithContinueAfterThen
 }
 ```
 
-In this example, the steps "And something" and "And something else" will be run, even though the "Then something" steps fails, because they are after the first step beginning with "Then ".
+In this example, the steps "And something" and "And something else" will be run, even though the "Then something" steps fails, because they are *after* the first step beginning with "Then ".
