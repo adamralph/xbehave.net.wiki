@@ -10,3 +10,4 @@
 * [[Object disposal]]
 * [[Teardown]]
 * [[Skipping steps and scenarios]]
+* [[Step metadata]]
