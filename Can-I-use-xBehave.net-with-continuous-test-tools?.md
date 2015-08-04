@@ -1,13 +1,6 @@
 ### NCrunch
 
-NCrunch works fine with xBehave.net after jumping through one relatively painless hoop: you need at least one vanilla `[Fact]` xUnit.net test method to be present in your test assembly, otherwise NCrunch fails to recognise your assembly as a test assembly. This can be a dummy, E.g.
-
-```c#
-[Fact]
-public void HelloNCrunch()
-{
-}
-```
+NCrunch works fine with xBehave.net with the exception of one minor coverage indicator issue when a scenario has a failing step. The coverage indicators are still readable and the line which is the source of the exception is highlighted correctly, but there are some extraneous failure indicators in non-failing steps. We regard this as a minor annoyance and we do not hesitate to recommend the use of NCrunch with xBehave.net.
 
 ### ContinuousTests a.k.a MightyMoose a.k.a AutoTest
 
