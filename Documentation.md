@@ -10,4 +10,3 @@
 * [[Object disposal]]
 * [[Teardown]]
 * [[Skipping steps and scenarios]]
-* [[Timeouts]]
