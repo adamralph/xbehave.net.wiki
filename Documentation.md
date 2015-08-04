@@ -12,3 +12,4 @@
 * [[Skipping steps and scenarios]]
 * [[Step metadata]]
 * [[Continuing on failure]]
+* [[Step filters]]
