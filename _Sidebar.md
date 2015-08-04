@@ -14,6 +14,7 @@
   * [[Teardown]]
   * [[Skipping steps and scenarios]]
   * [[Step metadata]]
+  * [[Continuing on failure]]
 * [[Extending xBehave.net]]
   * [[Defining a custom step method]]
   * [[Defining a custom syntax]]
