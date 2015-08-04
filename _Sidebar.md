@@ -13,6 +13,7 @@
   * [[Object disposal]]
   * [[Teardown]]
   * [[Skipping steps and scenarios]]
+  * [[Step metadata]]
 * [[Extending xBehave.net]]
   * [[Defining a custom step method]]
   * [[Defining a custom syntax]]
