@@ -3,7 +3,8 @@ When running a scenario, xBehave.net gathers the definitions of the steps which 
 ```C#
 private sealed class MyFilterAttribute : Attribute, IFilter<IStepDefinition>
 {
-    public IEnumerable<IStepDefinition> Filter(IEnumerable<IStepDefinition> steps)
+    public IEnumerable<IStepDefinition> Filter(
+        IEnumerable<IStepDefinition> steps)
     {
         ...
     }
