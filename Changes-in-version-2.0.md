@@ -12,7 +12,7 @@
 
 ### Removed
 * `Given()`, `When()`, `Then()`, `And()` and `But()`. Use `f()`, `_()` or `x()` instead.
-* [[Timeouts]] have been removed under the same rationale used for [xUnit.net 2.0](http://xunit.github.io/docs/test-migration.html).
+* Timeouts have been removed under the same rationale used for [xUnit.net 2.0](http://xunit.github.io/docs/test-migration.html).
 * Isolated steps have been removed as this is a rarely (if ever) used feature that adds considerable implementation overhead.
 * [[Object disposal]] without passing a context object to `Using()` (deprecated in 1.x).
 * An undocumented feature which allows global continuation of step execution when certain types of step fail.
