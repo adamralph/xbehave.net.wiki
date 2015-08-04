@@ -1,6 +1,6 @@
 When any step in a scenario fails, the default behaviour of xBehave.net is to skip all remaining steps. However, there may be cases when you want to continue the execution of remaining steps when a specific step fails. This can be done very easily using the `OnFailure()` extension method.
 
-E.g. let us imagine that our calculator is some bizarre steampunk museum piece which tends to overheat. We may want to ensure that it doesn't overheat when adding two numbers together, but in the case it does, we are still interested in getting the right answer. If the calculator does overheat, the scenario will still fail, since that step will fail, but the step which test the answer will still be run so that we can inspect the outcome of the assertion.
+E.g. let us imagine that our calculator is some bizarre steampunk museum piece which tends to overheat. We may want to ensure that it doesn't overheat when adding two numbers together, but in the case it does, we are still interested in getting the right answer. If the calculator does overheat, the scenario will still fail, since the step that tests the temperature will fail, but the subsequent step which tests the answer will still be run so that we can still inspect the outcome of that assertion.
 
 ```C#
 [Scenario]
