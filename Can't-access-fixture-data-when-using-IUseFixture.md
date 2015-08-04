@@ -1,6 +1,8 @@
-A [bug](https://github.com/xbehave/xbehave.net/issues/87) has been raised for this.
+This problem affected xBehave.net 1.x only.
 
-Until the bug is fixed (which should be soon), the workaround is to make the field which stores your fixture data `static`, e.g.:
+A [bug](https://github.com/xbehave/xbehave.net/issues/87) was been raised for this but it will not be fixed.
+
+The workaround is to make the field which stores your fixture data `static`, e.g.:
 
 ```csharp
 public class MyFeature : IUseFixture<MyFixture>
