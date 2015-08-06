@@ -1,7 +1,7 @@
 When running a scenario, xBehave.net gathers the definitions of the steps which constitute that scenario and runs them in sequence. To customisation this sequence of steps, you have the ability to define custom step filter attributes.
 
 ```C#
-private sealed class MyFilterAttribute : Attribute, IFilter<IStepDefinition>
+public sealed class MyFilterAttribute : Attribute, IFilter<IStepDefinition>
 {
     public IEnumerable<IStepDefinition> Filter(
         IEnumerable<IStepDefinition> steps)
