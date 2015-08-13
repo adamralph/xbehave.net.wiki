@@ -1,0 +1,1 @@
+[Yes](https://github.com/xbehave/xbehave.net/issues/35#issuecomment-129034117). There is an [ongoing investigation](https://github.com/xbehave/xbehave.net/issues/35) into making this more elegant.
