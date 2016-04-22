@@ -1,6 +1,6 @@
 **This issue affects 1.x versions only. It does not affect versions 2.x and above.**
 
-A [bug](https://github.com/xbehave/xbehave.net/issues/87) was been raised for this but it will not be fixed.
+A [bug](https://github.com/xbehave/xbehave.net/issues/87) was raised for this but it will not be fixed.
 
 The workaround is to make the field which stores your fixture data `static`, e.g.:
 
