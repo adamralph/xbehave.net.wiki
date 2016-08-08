@@ -1,8 +1,8 @@
-* Ensure you are able to execute [xUnit.net](https://xunit.github.io/) tests in Visual Studio
+* Ensure you are able to execute [xUnit.net](https://xunit.github.io/) tests, in Visual Studio or your environment of choice
 * Create a new Class Library project
-* Open the package manager console
+* Open the package manager console (or your package manager of choice)
   - Tools -> Library Package Manager -> Package Manager Console
-* Execute `Install-Package Xbehave`
+* Execute `Install-Package Xbehave` (or the equivalent command in your chosen package manager)
 * Add the following code to a class file in your project:
 ```csharp
 namespace XBehaveQuickStart
