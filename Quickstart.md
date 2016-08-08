@@ -8,7 +8,6 @@
 namespace XBehaveQuickStart
 {
     using Xbehave;
-    using Xunit;
 
     public class Calculator
     {
@@ -33,13 +32,14 @@ namespace XBehaveQuickStart
                 .x(() => answer = calculator.Add(x, y));
 
             "Then the answer is 3"
-                .x(() => Assert.Equal(3, answer));
+                .x(() => Xunit.Assert.Equal(3, answer));
         }
     }
 }
 ```
 * Execute the scenario in exactly the same way you would normally execute an xUnit.net `Fact` or `Theory`
 * Observe the execution of 5 successful tests, one for each step in the scenario
-* Voilà - you've just written and successfully executed your first xBehave.net scenario
+
+Voilà! You've just written and successfully executed your first xBehave.net scenario.
 
 For more information, see [[Writing scenarios]] and [[Running scenarios]].
