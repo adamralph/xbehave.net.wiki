@@ -94,6 +94,6 @@ public void Addition()
 ```
 
 ### Steps
-Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, xBehave.net does not distinguish between each type of step. It is up to you to organise them as you see fit. You don't have to use the "Given", "When", "Then" language. The names of the steps themselves are free text and you can choose to use any convention you like (see [[Step names]]). If you don't like the `x` method you can use [[the f or _ methods|The x, f and _ methods]] instead or you can even extend xBehave.net with your own methods (see [[Extending xBehave.net]]).
+Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, xBehave.net does not distinguish between each type of step. It is up to you to organise them as you see fit. You don't have to use the "Given", "When", "Then" language. The names of the steps themselves are free text and you can choose to use any convention you like (see [[Step names]]). If you don't like the `x` method you can extend xBehave.net with your own methods (see [[Extending xBehave.net]]).
 
 For an explanation of what happens when you run a scenario, see [[Running scenarios]].
