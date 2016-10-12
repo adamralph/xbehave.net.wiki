@@ -43,6 +43,10 @@ namespace Widgets.Features
         [Scenario]
         public void Addition(int x, int y, Calculator calculator, int answer)
         {
+            // NOTE: This method should only contain step definitions.
+            // It doesn't make sense to write any code outside them.
+            // (See the note below under "Steps".)
+
             "Given the number 1"
                 .x(() => x = 1);
 
@@ -95,5 +99,7 @@ public void Addition()
 
 ### Steps
 Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, xBehave.net does not distinguish between each type of step. It is up to you to organise them as you see fit. You don't have to use the "Given", "When", "Then" language. The names of the steps themselves are free text and you can choose to use any convention you like (see [[Step names]]). If you don't like the `x` method you can extend xBehave.net with your own methods (see [[Extending xBehave.net]]).
+
+**Note:** You should not be writing any code inside a scenario method which is outside one of the step definitions. It doesn't make sense to do so, since a scenario method only exists in order to define the steps, and it is executed in a context which makes that assumption. Some things, e.g. an [`ITestOutputHelper`](https://xunit.github.io/docs/capturing-output.html#output-in-tests) will not work when called outside a step. Indeed, it should never be *necessary* to write code outside of a step. If you ever find a need to do so, please let us know by either [raising an issue](https://github.com/xbehave/xbehave.net/issues) or [chatting to us](https://gitter.im/xbehave/xbehave.net). There are exceptions to every rule, and it would be extremely valuable for us to know about them.
 
 For an explanation of what happens when you run a scenario, see [[Running scenarios]].
