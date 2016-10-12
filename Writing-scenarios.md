@@ -69,17 +69,17 @@ Let's examine this scenario bit by bit.
 
 ### Feature Introduction
 ```csharp
-    // In order to build complicated widgets
-    // As a widget builder
-    // I want a calculator for performing basic arithmetic
-    public class CalculatorFeature
+// In order to build complicated widgets
+// As a widget builder
+// I want a calculator for performing basic arithmetic
+public class CalculatorFeature
 ```
 As in [Cucumber](https://github.com/cucumber/cucumber/wiki/Feature-Introduction), this is free text which is not parsed. Its purpose is to describe the feature to the reader. The name of the feature is the class name, which is the equivalent of the first line of a Cucumber feature introduction.
 
 ### Scenario Name
 ```csharp
-        [Scenario]
-        public void Addition(int x, int y, Calculator calculator, int answer)
+[Scenario]
+public void Addition(int x, int y, Calculator calculator, int answer)
 ```
 The `[Scenario]` attribute marks the method as a scenario and is the equivalent of the xUnit.net `[Fact]` and NUnit `[Test]` attributes. The name of the scenario is the method name.
 
