@@ -1,6 +1,7 @@
 * [[Changes in version 2.0]]
 * [[Writing scenarios]]
 * [[Running scenarios]]
+* [[Debugging scenarios]]
 * [[Assertions]]
 * [[Step names]]
 * [[Scenarios with examples]]
