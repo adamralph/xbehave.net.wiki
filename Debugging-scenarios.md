@@ -24,4 +24,4 @@ When you hit this break point, the values of `x` and `y` will be `1` and `2` bec
 
 ### Source stepping
 
-xBehave.net supports source stepping via [SourceLink](https://ctaggart.github.io/SourceLink/). To set this up in Visual Studio, follow the [instructions](https://ctaggart.github.io/SourceLink/visualstudio.html).
+xBehave.net (version 2.2.0 onwards) supports source stepping via [SourceLink](https://ctaggart.github.io/SourceLink/). To set this up in Visual Studio, follow the [instructions](https://ctaggart.github.io/SourceLink/visualstudio.html).
