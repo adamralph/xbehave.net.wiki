@@ -21,3 +21,7 @@ Put your break point on a statement in the *body* of a step like so:
 When you hit this break point, the values of `x` and `y` will be `1` and `2` because the previous steps have been executed, and the step you are attempting to debug is being executed:
 
 ![image](https://cloud.githubusercontent.com/assets/677704/19700712/af353f92-9af8-11e6-8af7-e92a8581a008.png)
+
+### Source stepping
+
+xBehave.net supports source stepping via [SourceLink](https://ctaggart.github.io/SourceLink/). To set this up in Visual Studio, follow the [instructions](https://ctaggart.github.io/SourceLink/visualstudio.html).
