@@ -1,3 +1,6 @@
+### All versions
+* [[Steps which assign task variables are never completed]]
+
 ### 2.x
 * [[Scenarios are shown as a single test in ReSharper instead of a test for each step]]
 * [[Tests are not found when using the xunit.runner.msbuild in TeamCity]]
