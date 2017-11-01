@@ -1,5 +1,5 @@
 ### All versions
-* [[Steps which assign task variables are never completed]]
+* [[Steps which return tasks that never complete, are never completed]]
 
 ### 2.x
 * [[Scenarios are shown as a single test in ReSharper instead of a test for each step]]
