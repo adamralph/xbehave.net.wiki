@@ -17,6 +17,6 @@ public void Addition(int x, int y, AsyncCalculator calculator, int answer)
         .x(async () => answer = await calculator.Add(x, y));
 
     "Then the answer is 3"
-        .f(() => answer.Should().Be(3));
+        .x(() => answer.Should().Be(3));
 }
 ```
