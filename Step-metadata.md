@@ -7,13 +7,13 @@ For example, you may want to interact with the file system isolate all your acti
 public void SomeScenario(string folderName)
 {
     "Given a folder"
-        .f(c => Directory.CreateDirectory(folderName = c.Step.Scenario.DisplayName))
+        .x(c => Directory.CreateDirectory(folderName = c.Step.Scenario.DisplayName))
         .Teardown(() => Directory.Delete(folderName));
 
     "When..."
-        .f(() => ...);
+        .x(() => ...);
 
     "Then..."
-        .f(() => ...);
+        .x(() => ...);
 }
 ```
