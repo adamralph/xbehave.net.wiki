@@ -1,7 +1,7 @@
 xBehave.net allows the addition of background steps, equivalent to Cucumber [Background](https://github.com/cucumber/cucumber/wiki/Background).
 
 E.g.
-```csharp
+```C#
 public class CalculatorFeature
 {
     private Calculator calculator;
