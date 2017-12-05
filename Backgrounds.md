@@ -10,39 +10,39 @@ public class CalculatorFeature
     public void Background() // this method can have any name
     {
         "Given a calculator"
-            .f(() => this.calculator = new Calculator());
+            .x(() => this.calculator = new Calculator());
     }
 
     [Scenario]
     public void Addition(int x, int y, int answer)
     {
         "Given the number 1"
-            .f(() => x = 1);
+            .x(() => x = 1);
 
         "And the number 2"
-            .f(() => y = 2);
+            .x(() => y = 2);
 
         "When I add the numbers together"
-            .f(() => answer = calculator.Add(x, y));
+            .x(() => answer = calculator.Add(x, y));
 
         "Then the answer is 3"
-            .f(() => Assert.Equal(3, answer));
+            .x(() => Assert.Equal(3, answer));
     }
 
     [Scenario]
     public void Multiplication(int x, int y, int answer)
     {
         "Given the number 2"
-            .f(() => x = 2);
+            .x(() => x = 2);
 
         "And the number 3"
-            .f(() => y = 3);
+            .x(() => y = 3);
 
         "When I multiply the numbers together"
-            .f(() => answer = calculator.Multiply(x, y));
+            .x(() => answer = calculator.Multiply(x, y));
 
         "Then the answer is 6"
-            .f(() => Assert.Equal(6, answer));
+            .x(() => Assert.Equal(6, answer));
     }
 }
 ```
@@ -62,9 +62,9 @@ public abstract class CoolFeature
     public void Background()
     {
         "Given..."
-            .f(() => ...);
+            .x(() => ...);
         "And...
-            .f(() => ...);
+            .x(() => ...);
         ...
     }
 }
