@@ -7,7 +7,7 @@ public class CalculatorFeature
     private Calculator calculator;
 
     [Background]
-    public void Background()
+    public void Background() // this method can have any name
     {
         "Given a calculator"
             .f(() => this.calculator = new Calculator());
