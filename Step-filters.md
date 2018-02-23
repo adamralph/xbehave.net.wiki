@@ -17,13 +17,13 @@ public class MyFeature
     public void Scenario()
     {
         "Given something"
-            .f(() => ...);
+            .x(() => ...);
 
         "When something"
-            .f(() => ...);
+            .x(() => ...);
 
         "Then something"
-            .f(() => ...);
+            .x(() => ...);
     }
 }
 ```
@@ -54,19 +54,19 @@ public class ScenarioWithContinueAfterThen
     public void Scenario()
     {
         "Given something"
-            .f(() => { });
+            .x(() => { });
 
         "When something"
-            .f(() => { });
+            .x(() => { });
 
         "Then something"
-            .f(() => { throw new InvalidOperationException(); });
+            .x(() => { throw new InvalidOperationException(); });
 
         "And something"
-            .f(() => { });
+            .x(() => { });
 
         "And something else"
-            .f(() => { });
+            .x(() => { });
     }
 }
 ```
