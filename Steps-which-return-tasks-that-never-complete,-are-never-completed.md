@@ -4,7 +4,7 @@ For example, an expression which assigns a `Task` variable will return that `Tas
 
 ```csharp
 "Given a task"
-    ._(() => task = new Task(() => { }));
+    .x(() => task = new Task(() => { }));
 ```
 
 When the step is executed, xBehave.net will await the `Task` before executing the next step. Because the `Task` never completes, the step will never complete.
@@ -13,7 +13,7 @@ The workaround is to use a block instead of an expression:
 
 ```csharp
 "Given a task"
-    ._(() =>
+    .x(() =>
     {
         task = new Task(() => { })
     });
