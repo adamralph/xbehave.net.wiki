@@ -14,7 +14,7 @@ public class CandyShopFeature
     public void BuyingCandy(ICandy lollipop, ICandyShop shop, SweetTooth developer)
     {
         "Given a shop with a top selling candy"
-            .f(() =>
+            .x(() =>
             {
                 lollipop = A.Fake<ICandy>();
                 shop = A.Fake<ICandyShop>();
@@ -22,13 +22,13 @@ public class CandyShopFeature
             });
 
         "And a sweet tooth developer"
-            .f(() => developer = new SweetTooth());
+            .x(() => developer = new SweetTooth());
 
         "When the developer buys the tastiest candy from the shop"
-            .f(() => developer.BuyTastiestCandy(shop));
+            .x(() => developer.BuyTastiestCandy(shop));
 
         "Then the developer should have bought the top selling candy"
-            .f(() => A.CallTo(() => shop.BuyCandy(lollipop)).MustHaveHappened());
+            .x(() => A.CallTo(() => shop.BuyCandy(lollipop)).MustHaveHappened());
     }
 }
 ```
