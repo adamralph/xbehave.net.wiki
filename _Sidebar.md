@@ -4,6 +4,7 @@
   * [[Changes in version 2.0]]
   * [[Writing scenarios]]
   * [[Running scenarios]]
+  * [[Package dependencies]]
   * [[Debugging scenarios]]
   * [[Assertions]]
   * [[Step names]]
