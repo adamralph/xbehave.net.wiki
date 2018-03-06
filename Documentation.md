@@ -1,4 +1,3 @@
-* [[Changes in version 2.0]]
 * [[Writing scenarios]]
 * [[Running scenarios]]
 * [[Package dependencies]]
@@ -14,3 +13,4 @@
 * [[Step metadata]]
 * [[Continuing on failure]]
 * [[Step filters]]
+* [[Changes in version 2.0]]
