@@ -3,30 +3,15 @@ If the `x` method is not to your taste, it's trivial to define your own synonym(
 ```csharp
 public static class MyExtensions
 {
-    public static IStep o(this string text, Action body)
-    {
-        return text.x(body);
-    }
+    public static IStep o(this string text, Action body) => text.x(body);
 
-    public static IStep ʃ(this string text, Action body)
-    {
-        return text.x(body);
-    }
+    public static IStep ʃ(this string text, Action body) => text.x(body);
 
-    public static IStep σʃσ(this string text, Action body)
-    {
-        return text.x(body);
-    }
+    public static IStep σʃσ(this string text, Action body) => text.x(body);
 
-    public static IStep 梟(this string text, Action body)
-    {
-        return text.x(body);
-    }
+    public static IStep 梟(this string text, Action body) => text.x(body);
 
-    public static IStep χ(this string text, Action body)
-    {
-        return text.x(body);
-    }
+    public static IStep χ(this string text, Action body) => text.x(body);
 }
 ```
 
@@ -35,24 +20,12 @@ Note that to support [[object disposal]] and [[async steps]] you need to provide
 ```csharp
 public static class MyExtensions
 {
-    public static IStep o(this string text, Action body)
-    {
-        return text.x(body);
-    }
+    public static IStep o(this string text, Action body) => text.x(body);
 
-    public static IStep o(this string text, Action<IStepContext> body)
-    {
-        return text.x(body);
-    }
+    public static IStep o(this string text, Action<IStepContext> body) => text.x(body);
 
-    public static IStep o(this string text, Func<Task> body)
-    {
-        return text.x(body);
-    }
+    public static IStep o(this string text, Func<Task> body) => text.x(body);
 
-    public static IStep o(this string text, Func<IStepContext, Task> body)
-    {
-        return text.x(body);
-    }
+    public static IStep o(this string text, Func<IStepContext, Task> body) => text.x(body);
 }
 ```
