@@ -28,9 +28,9 @@ public class MyFeature
 }
 ```
 
-Before the steps are run, xBehave.net will identify all custom filter attributes which implement `IFilter<IStepDefinition>`, the sequence of steps will be passed through each filter in turn and xBehave.net will then run whatever sequence of steps are returned at the end of this pipeline. You may declare your attributes at the assembly, type or method level and xBehave.net will find them and apply them in that order. If multiple filters are declared at any of those levels, xBehave.net will apply them in the order it finds them in the compiled assembly.
+Before the steps are run, xBehave.net will identify all custom filter attributes which implement `IFilter<IStepDefinition>`. The sequence of steps will be passed through each filter in turn. xBehave.net will then run the sequence of steps returned at the end of this pipeline. You may declare your attributes at the assembly, type or method level. xBehave.net will find them and apply them in that order. If multiple filters are declared at any of those levels, xBehave.net will apply them in the order it finds them in the compiled assembly.
 
-For example, you may want to define a filter which ensures that after the first step beginning with "Then " has run, all subsequent steps are always run, regardless of whether a step fails:
+For example, you may want to define a filter which ensures that, after the first step beginning with "Then " has run, all subsequent steps are always run, regardless of whether a step fails:
 
 ```C#
 private sealed class ContinueAfterThenAttribute
