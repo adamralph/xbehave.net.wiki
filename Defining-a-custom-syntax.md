@@ -12,14 +12,20 @@ namespace Widget.Specs
     using Xbehave;
     using Xbehave.Fluent;
 
-    public class Calculator
+    // custom syntax
+    public class SpecAttribute : ScenarioAttribute
     {
-        public int Add(int x, int y)
+    }
+
+    public static class XSpecExtensions
+    {
+        public static IStep Do(this string text, Action body)
         {
-            return x + y;
+            return text.x(body);
         }
     }
 
+    // specs
     public class DescribeCalculator
     {
         [Spec]
@@ -36,15 +42,12 @@ namespace Widget.Specs
         }
     }
 
-    public class SpecAttribute : ScenarioAttribute
+    // system under test
+    public class Calculator
     {
-    }
-
-    public static class XSpecExtensions
-    {
-        public static IStep Do(this string text, Action body)
+        public int Add(int x, int y)
         {
-            return text.x(body);
+            return x + y;
         }
     }
 }
