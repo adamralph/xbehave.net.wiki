@@ -1,4 +1,4 @@
-When running a scenario, xBehave.net gathers the definitions of the steps which constitute that scenario and runs them in sequence. To customise this sequence of steps, you have the ability to define custom step filter attributes.
+When running a scenario, xBehave.net gathers the definitions of the steps in the scenario and runs them in sequence. To customise this sequence of steps, you have the ability to define custom step filter attributes.
 
 ```C#
 public sealed class MyFilterAttribute : Attribute, IFilter<IStepDefinition>
