@@ -2,7 +2,7 @@ Extending xBehave.net is very easy. It is itself an extension to xUnit.net and h
 
 For example, the default syntax in xBehave.net is `[Scenario]` and `x()` but this is easy to change. You can inherit from the `[Scenario]` attribute to provide your own alternative language for the 'scenario' concept. You can [[define a custom method|defining a custom step method]]) to replace `x()`.
 
-E.g. adding xSpec style `Do` and a `[Spec]` attribute.
+E.g. adding xSpec style `[Spec]` and `Do`:
 
 ```csharp
 namespace Widget.Specs
