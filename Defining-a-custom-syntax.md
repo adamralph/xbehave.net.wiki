@@ -44,7 +44,7 @@ namespace Widget.Specs
     {
         public static IStep Do(this string text, Action body)
         {
-            return text.f(body);
+            return text.x(body);
         }
     }
 }
