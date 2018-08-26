@@ -19,10 +19,7 @@ namespace Widget.Specs
 
     public static class XSpecExtensions
     {
-        public static IStep Do(this string text, Action body)
-        {
-            return text.x(body);
-        }
+        public static IStep Do(this string text, Action body) => text.x(body);
     }
 
     // specs
@@ -45,10 +42,7 @@ namespace Widget.Specs
     // system under test
     public class Calculator
     {
-        public int Add(int x, int y)
-        {
-            return x + y;
-        }
+        public int Add(int x, int y) => x + y;
     }
 }
 ```
