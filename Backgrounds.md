@@ -63,7 +63,7 @@ public abstract class CoolFeature
     {
         "Given..."
             .x(() => ...);
-        "And...
+        "And..."
             .x(() => ...);
         ...
     }
