@@ -19,7 +19,7 @@ namespace Widget.Specs
 
     public static class XSpecExtensions
     {
-        public static IStep Do(this string text, Action body) => text.x(body);
+        public static IStepBuilder Do(this string text, Action body) => text.x(body);
     }
 
     // specs
