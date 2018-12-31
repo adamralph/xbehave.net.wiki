@@ -30,5 +30,5 @@ results in this output:
 
 There are few things to note here:
 * Each parameter which does not have a corresponding example value (based purely on number of values/parameters) continues to have its default value passed (`null` for reference types and zero values for value types).
-* You are not limited to using only the `[Example]` attribute for providing values. Any attribute which inherits from the xUnit.net`s `DataAttribute` will also work, including xUnit.net's own `[ClassData]` and `[MemberData]`.
+* You are not limited to using only the `[Example]` attribute for providing values. Any attribute which inherits from the xUnit.net's `DataAttribute` will also work, including xUnit.net's own `[ClassData]` and `[MemberData]`.
 * Each `[Example]` effectively generates a new scenario.
