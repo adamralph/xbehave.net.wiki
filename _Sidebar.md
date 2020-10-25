@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Quickstart]]
+* [[Quick start]]
 * [[Documentation]]
   * [[Writing scenarios]]
   * [[Running scenarios]]
