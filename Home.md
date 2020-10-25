@@ -1,7 +1,7 @@
 ![xBehave.net](https://raw.github.com/xbehave/xbehave.net/master/assets/xbehave_128x128.png)
 
 ### TL;DR
-[[Quickstart]]
+[[Quick start]]
 
 ### About xBehave.net
 [xBehave.net](http://xbehave.github.io/) is a testing framework for .NET which allows you to use natural language to describe your scenarios.
