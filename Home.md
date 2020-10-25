@@ -10,7 +10,7 @@ xBehave.net is a an extension to [xUnit.net](http://xunit.net/) so you can use a
 
 xBehave.net was originally inspired by [Cucumber](http://cukes.info/). If you are familiar with Cucumber then you will feel right at home with xBehave.net. If you've never used Cucumber before, don't worry. xBehave.net is not restricted to Cucumber's "Given When Then" Gherkin language. You have [[complete freedom with your vocabulary|Step names]] and you [[can even extend xBehave.net|Extending xBehave.net]] with method and attribute names which are better suited to your chosen vocabulary.
 
-* [[Quickstart]]
+* [[Quick start]]
 * [[Documentation]]
 * [[Extending xBehave.net]]
 * [[FAQ]]
