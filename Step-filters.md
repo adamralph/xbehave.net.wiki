@@ -4,7 +4,7 @@ When running a scenario, xBehave.net gathers the definitions of the steps in the
 public sealed class MyFilterAttribute : Attribute, IFilter<IStepDefinition>
 {
     public IEnumerable<IStepDefinition> Filter(
-        IEnumerable<IStepDefinition> steps)
+        IEnumerable<IStepDefinition> source)
     {
         ...
     }
@@ -36,9 +36,9 @@ For example, you may want to define a filter which ensures that, after the first
 public sealed class ContinueAfterThenAttribute
     : Attribute, IFilter<IStepDefinition>
 {
-    public IEnumerable<IStepDefinition> Filter(IEnumerable<IStepDefinition> steps)
+    public IEnumerable<IStepDefinition> Filter(IEnumerable<IStepDefinition> source)
     {
-        foreach (var step in steps)
+        foreach (var step in source)
         {
             if (step.Text.StartsWith("Then ", StringComparison.OrdinalIgnoreCase))
             {
